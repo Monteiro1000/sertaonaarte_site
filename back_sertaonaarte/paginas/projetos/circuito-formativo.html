@@ -1,12 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Circuito Formativo | Associação Cultural Sertão na Arte</title>
   <meta name="description" content="Circuito Formativo: oficinas, capacitação em música, audiovisual e gestão cultural em Nossa Senhora da Glória/SE.">
-  <meta name="theme-color" content="#0f0d0b">
+  <meta name="theme-color" content="#efe2c7">
   <link rel="canonical" href="https://sertaonaarte.com.br/paginas/projetos/circuito-formativo.html">
+
+  <!-- Anti-FOUC: abre sempre em CLARO em toda nova visita (ignora prefers-color-scheme) -->
+  <script>
+    (function(){try{var t=sessionStorage.getItem('sna_session_theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+  </script>
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website">
@@ -26,10 +31,10 @@
   <link rel="icon" type="image/png" href="../../assets/img/brand/favicon.png">
   <link rel="apple-touch-icon" href="../../assets/img/brand/favicon.png">
 
-  <!-- Tipografia (font-display: swap) -->
+  <!-- Tipografia oficial: Anton + Plus Jakarta Sans (font-display: swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Design System Modular -->
   <link rel="stylesheet" href="../../assets/css/tokens.css">
@@ -39,13 +44,13 @@
   <link rel="stylesheet" href="../../assets/css/pages.css">
 
 </head>
-<body class="theme-formacao">
+<body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="../../index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
-        <img src="../../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      <a class="site-brand" href="../../index.html" aria-label="Rock Sertão 25 Anos — Associação Cultural Sertão na Arte">
+        <img src="../../assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Rock Sertão 25 Anos" width="900" height="564" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
       </a>
 
       <nav class="site-nav" aria-label="Navegação principal">
@@ -59,9 +64,17 @@
         <a class="btn btn--primary btn--sm" href="../../index.html#contato">Contato</a>
       </nav>
 
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-      </button>
+      <div class="site-header__controls">
+        <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false" title="Alternar tema claro/escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-toggle__text">Escuro</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -81,6 +94,11 @@
           <li><a class="mobile-drawer__link" href="../../paginas/transparencia.html"><span>Transparência</span></a></li>
       </ul>
       <a class="btn btn--primary" href="../../index.html#contato">Entrar em contato</a>
+      <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle__text">Escuro</span>
+      </button>
       <div class="mobile-drawer__secondary">
         <a class="mobile-drawer__sublink" href="../../paginas/atividades.html">Atividades Formativas</a>
         <a class="mobile-drawer__sublink" href="../../paginas/galeria.html">Galeria de Fotos</a>
@@ -106,8 +124,8 @@
         <div class="project-split">
           <div class="stack-md">
             <div>
-              <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Capacitação • Música • Audiovisual • Gestão</span>
-              <h1 class="page-hero__title">Circuito Formativo</h1>
+              <p class="eyebrow eyebrow--rust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Capacitação • Música • Audiovisual • Gestão</p>
+              <h1 class="page-hero__title">Circuito <span class="title-mark">Formativo</span></h1>
             </div>
             <p class="text-secondary">O Circuito Formativo organiza processos de aprendizagem para artistas, produtores, coletivos e agentes culturais — transformando interesse em prática, fortalecendo autonomia e ampliando repertórios no sertão.</p>
             <div class="page-hero__actions">
@@ -126,12 +144,12 @@
       <div class="container">
         <div class="project-split">
           <div class="stack-md">
-            <h2 class="section-title">Formar para <span class="accent">permanecer e crescer</span></h2>
+            <h2 class="section-title">Formar para permanecer e crescer</h2>
             <p class="text-secondary">O Circuito Formativo surge da percepção de que a cena cultural precisa de continuidade, ferramentas e espaços de aprendizagem para se fortalecer. É preciso acesso a processos que ajudem artistas e agentes culturais a estruturar melhor suas ideias, sua produção e sua presença no território.</p>
             <p class="text-secondary">Com oficinas, rodas de conversa, práticas compartilhadas e conteúdos voltados à música, ao audiovisual e à gestão, o projeto atua como um campo de desenvolvimento e criação de vínculos em rede.</p>
             <blockquote class="editorial-quote">“Formar é criar condições para que a cultura local tenha mais permanência, mais autonomia e mais capacidade de inventar seu próprio futuro.”</blockquote>
           </div>
-          <aside class="card card--accent stack-md">
+          <aside class="card card--poster stack-md">
             <h3>O que o circuito fortalece</h3>
             <ul class="bullet-list">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Desenvolvimento de artistas, coletivos e produtores culturais.</span></li>
@@ -146,10 +164,7 @@
 
     <section class="section section--alt">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> Registros</span>
-          <h2 class="section-title">Registros de <span class="accent">Aprendizagem</span></h2>
-        </div>
+        <div class="section-header"><p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> Registros</p><h2 class="section-title">Registros de Aprendizagem</h2></div>
         <div class="gallery-grid">
           
           <figure class="gallery-item">
@@ -194,43 +209,18 @@
 
     <section class="section" id="materiais">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg> Documentação Oficial</span>
-          <h2 class="section-title">Materiais e <span class="accent">Referências</span></h2>
-        </div>
+        <div class="section-header"><p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg> Documentação Oficial</p><h2 class="section-title">Materiais e Referências</h2></div>
         <ul class="doc-list">
-          <li class="doc-item">
-            <div class="doc-item__info">
-              <span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span>
-              <div>
-                <p class="doc-item__title">Extrato da Proposta — Circuito de Formação</p>
-                <p class="doc-item__meta">Estrutura da ação e formalização institucional (PDF)</p>
-              </div>
-            </div>
-            <a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/ExtratoProposta.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-          </li>
-          <li class="doc-item">
-            <div class="doc-item__info">
-              <span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span>
-              <div>
-                <p class="doc-item__title">Parecer de Mérito — Circuito de Formação</p>
-                <p class="doc-item__meta">Análise do valor cultural e escopo do processo formativo (PDF)</p>
-              </div>
-            </div>
-            <a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/parecerdemerito.pdf" target="_blank" rel="noopener noreferrer">Ler parecer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-          </li>
-          <li class="doc-item">
-            <div class="doc-item__info">
-              <span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span>
-              <div>
-                <p class="doc-item__title">Termo de Fomento — Circuito de Formação</p>
-                <p class="doc-item__meta">Memória administrativa e transparência da execução (PDF)</p>
-              </div>
-            </div>
-            <a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/termodefomento.pdf" target="_blank" rel="noopener noreferrer">Consultar termo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-          </li>
+          <li class="doc-item"><div class="doc-item__info"><span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span><div><p class="doc-item__title">Extrato da Proposta — Circuito de Formação</p><p class="doc-item__meta">Estrutura da ação e formalização institucional (PDF)</p></div></div><a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/ExtratoProposta.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></li>
+          <li class="doc-item"><div class="doc-item__info"><span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span><div><p class="doc-item__title">Parecer de Mérito — Circuito de Formação</p><p class="doc-item__meta">Análise do valor cultural e escopo do processo formativo (PDF)</p></div></div><a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/parecerdemerito.pdf" target="_blank" rel="noopener noreferrer">Ler parecer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></li>
+          <li class="doc-item"><div class="doc-item__info"><span class="doc-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span><div><p class="doc-item__title">Termo de Fomento — Circuito de Formação</p><p class="doc-item__meta">Memória administrativa e transparência da execução (PDF)</p></div></div><a class="btn btn--ghost btn--sm" href="../../documentos/circuitoDeFormacao/termodefomento.pdf" target="_blank" rel="noopener noreferrer">Consultar termo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></li>
         </ul>
       </div>
+    </section>
+
+    <section class="pnab-strip" aria-label="Apoio e realização institucional">
+      <img src="../../assets/img/brand/faixa-marcas-pnab-2026.webp" alt="Realização e apoio: Associação Cultural Sertão na Arte, itnet Telecom, Rádio 104,9 FM Boca da Mata, Departamento Municipal de Cultura, Secretaria Municipal de Educação e Cultura, Prefeitura de Nossa Senhora da Glória, FUNCAP Fundação de Cultura e Arte Aperipê de Sergipe, Secretaria Especial da Cultura, Governo do Estado de Sergipe, Sistema Nacional de Cultura (SNC), Política Nacional Aldir Blanc de Fomento à Cultura, Ministério da Cultura e Governo Federal Brasil." width="1200" height="195" class="pnab-strip__img" loading="lazy" decoding="async">
+      <p class="pnab-strip__text"><strong>Realização e Apoio:</strong> Associação Cultural Sertão na Arte · itnet Telecom · Rádio 104,9 FM Boca da Mata · Departamento Municipal de Cultura · Secretaria Municipal de Educação e Cultura · Prefeitura de Nossa Senhora da Glória · FUNCAP · Secretaria Especial da Cultura · Governo do Estado de Sergipe · Sistema Nacional de Cultura (SNC) · Política Nacional Aldir Blanc · Ministério da Cultura · Governo do Brasil.</p>
     </section>
   </main>
 
@@ -238,8 +228,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="../../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
-          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <p class="footer-col__title">Associação Cultural Sertão na Arte</p>
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão (25 anos em 2026) e de ações permanentes de formação e difusão artística.</p>
           <div class="social-links">
             <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -298,6 +288,7 @@
     <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
   </div>
   <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="../../assets/js/theme.js" defer></script>
   <script src="../../assets/js/accessibility.js" defer></script>
   <script src="../../assets/js/main.js" defer></script>
   <script src="../../assets/js/gallery.js" defer></script>

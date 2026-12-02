@@ -1,158 +1,87 @@
 /* ==========================================================================
-   ESTILOS ESPECÍFICOS POR PÁGINA — SERTÃO NA ARTE
+   ESTILOS ESPECÍFICOS POR PÁGINA — NOVA IDENTIDADE (COLAGEM / ROCK SERTÃO)
    ========================================================================== */
 
-/* Temas sutis das subpáginas de projeto (mantendo unidade institucional) */
-.theme-rock {
-  --page-accent: var(--accent-primary);
-  --page-accent-soft: var(--accent-primary-soft);
-}
-
-.theme-cine {
-  --page-accent: var(--accent-mandacaru);
-  --page-accent-soft: var(--accent-mandacaru-soft);
-}
-
-.theme-formacao {
-  --page-accent: var(--accent-ochre);
-  --page-accent-soft: var(--accent-ochre-soft);
-}
-
-/* ==================== HOME HERO ==================== */
-.home-hero {
+/* ==================== HOME HERO (COLAGEM + PINCELADA MOSTARDA) ==================== */
+.collage-hero {
   position: relative;
-  min-height: clamp(32rem, 80vh, 48rem);
-  display: flex;
-  align-items: flex-end;
-  padding-block: clamp(4rem, 9vw, 6.5rem) clamp(3rem, 6vw, 4.75rem);
+  padding-block: clamp(3rem, 7vw, 5.25rem);
   overflow: hidden;
-  border-bottom: 1px solid var(--border-warm);
 }
 
-.home-hero__media {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
+.collage-hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: center;
 }
 
-.home-hero__img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
+@media (min-width: 920px) {
+  .collage-hero__grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
 }
 
-.home-hero__overlay {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(90deg, rgba(15, 13, 11, 0.9) 0%, rgba(15, 13, 11, 0.58) 48%, rgba(15, 13, 11, 0.14) 100%),
-    linear-gradient(to top, rgba(15, 13, 11, 0.96) 0%, rgba(15, 13, 11, 0.12) 48%, rgba(15, 13, 11, 0.35) 100%);
-}
-
-.home-hero__content {
-  position: relative;
-  z-index: 1;
-  max-width: 40rem;
-}
-
-.home-hero__kicker {
-  color: var(--accent-ochre);
-  font-size: var(--text-xs);
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  margin-bottom: var(--space-3);
-}
-
-.home-hero__title {
+.collage-hero__title {
   font-size: var(--text-hero);
   line-height: 0.98;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
   margin-bottom: var(--space-4);
 }
 
-.home-hero__title span {
-  color: var(--accent-primary);
-}
-
-.home-hero__lead {
-  font-size: clamp(1rem, 1.8vw, 1.2rem);
-  color: var(--text-primary);
+.collage-hero__lead {
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  color: var(--text-secondary);
   max-width: 52ch;
-  margin-bottom: var(--space-6);
 }
 
-.home-hero__actions {
+.collage-hero__actions {
+  margin-top: var(--space-6);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3);
 }
 
-/* Destaque da Edição 25 Anos na Home */
-.edition-spotlight {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-6);
-  align-items: center;
-  background:
-    radial-gradient(circle at 0% 0%, var(--accent-primary-soft), transparent 52%),
-    var(--bg-surface);
-  border: 1px solid var(--border-warm);
-  border-radius: var(--radius-xl);
-  padding: clamp(1.5rem, 4vw, 2.75rem);
+.collage-hero__brush-accent {
+  max-width: 21rem;
+  margin-top: var(--space-6);
 }
 
-@media (min-width: 900px) {
-  .edition-spotlight {
-    grid-template-columns: 1.15fr 0.85fr;
-  }
-}
-
-.edition-spotlight__media {
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid var(--border-subtle);
-  aspect-ratio: 16 / 10;
-}
-
-.edition-spotlight__media img {
+.collage-hero__visual {
+  position: relative;
+  max-width: 31rem;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 2rem);
 }
 
-.schools-mini {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-3);
-  margin-top: var(--space-4);
+[data-theme="dark"] .collage-hero__visual {
+  background: url('../img/textures/papel-card-rasgado.webp') center / 100% 100% no-repeat;
 }
 
-.school-mini {
-  background: var(--bg-surface-elevated);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  overflow: hidden;
+[data-contrast="high"] .collage-hero__visual {
+  background: #ffffff;
+  border: 2px solid #ffd400;
+  border-radius: var(--radius-sm);
 }
 
-.school-mini img {
+.collage-hero__stroke {
+  position: absolute;
+  left: -6%;
+  right: -6%;
+  bottom: 10%;
+  width: 112%;
+  z-index: 0;
+  opacity: 0.92;
+}
+
+.collage-hero__logo {
+  position: relative;
+  z-index: 1;
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  height: auto;
 }
 
-.school-mini span {
-  display: block;
-  padding: var(--space-2) var(--space-3);
-  font-size: var(--text-xs);
-  font-weight: 700;
-  color: var(--accent-ochre);
-  text-align: center;
-}
-
-/* Home Contato Split */
+/* ==================== CONTATO SPLIT ==================== */
 .contact-layout {
   display: grid;
   grid-template-columns: 1fr;
@@ -161,7 +90,7 @@
 
 @media (min-width: 900px) {
   .contact-layout {
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 0.92fr 1.08fr;
     align-items: start;
   }
 }
@@ -180,12 +109,12 @@
 }
 
 .contact-info-item__icon {
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: var(--radius-md);
-  background: var(--accent-primary-soft);
-  border: 1px solid var(--border-warm);
-  color: var(--accent-ochre);
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-mustard);
+  border: 2px solid #0d160f;
+  color: #0d160f;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -193,8 +122,8 @@
 }
 
 .contact-info-item__icon svg {
-  width: 1.25rem;
-  height: 1.25rem;
+  width: 1.2rem;
+  height: 1.2rem;
 }
 
 .contact-info-item__label {
@@ -202,8 +131,8 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent-ochre);
-  margin-bottom: 0.2rem;
+  color: var(--accent-petrol-text);
+  margin-bottom: 0.15rem;
 }
 
 .contact-info-item__value {
@@ -211,7 +140,54 @@
   color: var(--text-secondary);
 }
 
-/* Páginas de Projeto (Split Hero + Story) */
+.contact-brand-seal {
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1.5px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.contact-brand-seal__img {
+  max-width: 8.5rem;
+  height: auto;
+}
+
+/* ==================== ESCOLAS (ETAPA II) ==================== */
+.schools-mini {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.school-mini {
+  background: var(--bg-surface-elevated);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.school-mini img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.school-mini span {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+/* ==================== PÁGINAS DE PROJETO ==================== */
 .project-split {
   display: grid;
   grid-template-columns: 1fr;
@@ -221,16 +197,17 @@
 
 @media (min-width: 920px) {
   .project-split {
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: 1.08fr 0.92fr;
   }
 }
 
 .project-visual {
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-sm);
   overflow: hidden;
-  border: 1px solid var(--border-warm);
+  border: 2px solid var(--border-ink);
   aspect-ratio: 16 / 10;
-  background: var(--bg-surface-elevated);
+  background: var(--bg-surface-subtle);
+  box-shadow: var(--shadow-poster-sm);
 }
 
 .project-visual img {
@@ -240,11 +217,14 @@
 }
 
 .editorial-quote {
-  margin-top: var(--space-6);
+  margin: var(--space-6) 0 0;
   padding: var(--space-5) var(--space-6);
-  border-left: 3px solid var(--page-accent);
+  border-left: 5px solid var(--color-mustard);
   background: var(--bg-surface-elevated);
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  border-top: 1.5px solid var(--border-subtle);
+  border-right: 1.5px solid var(--border-subtle);
+  border-bottom: 1.5px solid var(--border-subtle);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   font-size: var(--text-lg);
   color: var(--text-primary);
 }
@@ -267,17 +247,17 @@
 .bullet-list svg {
   width: 1.1rem;
   height: 1.1rem;
-  color: var(--page-accent);
+  color: var(--accent-petrol-text);
   flex-shrink: 0;
   margin-top: 0.2rem;
 }
 
-/* Transparência modal image */
+/* ==================== TRANSPARÊNCIA & ARQUIVOS ==================== */
 .transp-photo {
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   overflow: hidden;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-canvas);
+  border: 2px solid var(--border-default);
+  background: var(--bg-surface-subtle);
 }
 
 .transp-photo img {
@@ -296,7 +276,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent-ochre);
+  color: var(--accent-petrol-text);
 }
 
 .meta-dl dd {
@@ -305,16 +285,16 @@
   color: var(--text-primary);
 }
 
-/* Quero Tocar / Votação Encerrada */
 .archive-banner {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-6);
   align-items: center;
   background: var(--bg-surface);
-  border: 1px solid var(--border-warm);
-  border-radius: var(--radius-xl);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-md);
   padding: clamp(1.5rem, 4vw, 2.5rem);
+  box-shadow: var(--shadow-poster-sm);
 }
 
 @media (min-width: 820px) {
@@ -324,10 +304,10 @@
 }
 
 .archive-banner__media {
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-sm);
   overflow: hidden;
-  background: var(--bg-surface-elevated);
-  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-subtle);
+  border: 2px solid var(--border-ink);
 }
 
 .archive-banner__media img {
@@ -336,7 +316,12 @@
   display: block;
 }
 
-/* Cards de Vídeos */
+.archive-logo-frame {
+  max-width: 18rem;
+  margin-inline: auto;
+}
+
+/* ==================== VÍDEOS / PRINCÍPIOS / SUBNAV ==================== */
 .video-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -344,16 +329,10 @@
 }
 
 @media (min-width: 768px) {
-  .video-grid--2 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .video-grid--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  .video-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .video-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* Princípios (Missão / Visão / Valores) */
 .principles-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -361,33 +340,31 @@
 }
 
 @media (min-width: 820px) {
-  .principles-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  .principles-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* Subnav âncoras em páginas longas */
 .subnav {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
   margin-bottom: var(--space-8);
   padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 2px solid var(--border-subtle);
 }
 
 .subnav a {
   padding: 0.45rem 0.95rem;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
+  border: 1.5px solid var(--border-default);
+  color: var(--text-primary);
   font-size: var(--text-sm);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
 }
 
 .subnav a:hover {
-  border-color: var(--page-accent);
-  color: var(--text-primary);
+  background: var(--color-mustard);
+  border-color: #0d160f;
+  color: #0d160f;
 }

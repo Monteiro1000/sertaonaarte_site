@@ -1,35 +1,40 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Associação Cultural Sertão na Arte | Festival Rock Sertão 25 Anos</title>
-  <meta name="description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão (25 anos), Cine Sertão na Arte e ações formativas no sertão sergipano.">
-  <meta name="theme-color" content="#0f0d0b">
+  <meta name="description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão 25 Anos (12 de dezembro de 2026 com Angra), Cine Sertão na Arte e ações formativas.">
+  <meta name="theme-color" content="#efe2c7">
   <link rel="canonical" href="https://sertaonaarte.com.br/">
+
+  <!-- Anti-FOUC: abre sempre em CLARO em toda nova visita (ignora prefers-color-scheme) -->
+  <script>
+    (function(){try{var t=sessionStorage.getItem('sna_session_theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+  </script>
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Associação Cultural Sertão na Arte">
   <meta property="og:title" content="Associação Cultural Sertão na Arte | Festival Rock Sertão 25 Anos">
-  <meta property="og:description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão (25 anos), Cine Sertão na Arte e ações formativas no sertão sergipano.">
+  <meta property="og:description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão 25 Anos (12 de dezembro de 2026 com Angra), Cine Sertão na Arte e ações formativas.">
   <meta property="og:url" content="https://sertaonaarte.com.br/">
   <meta property="og:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Associação Cultural Sertão na Arte | Festival Rock Sertão 25 Anos">
-  <meta name="twitter:description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão (25 anos), Cine Sertão na Arte e ações formativas no sertão sergipano.">
+  <meta name="twitter:description" content="Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE. Realizadora do Festival Rock Sertão 25 Anos (12 de dezembro de 2026 com Angra), Cine Sertão na Arte e ações formativas.">
   <meta name="twitter:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
 
   <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/brand/favicon.png">
 
-  <!-- Tipografia (font-display: swap) -->
+  <!-- Tipografia oficial: Anton + Plus Jakarta Sans (font-display: swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Design System Modular -->
   <link rel="stylesheet" href="assets/css/tokens.css">
@@ -43,7 +48,7 @@
   "@type": "CulturalOrganization",
   "name": "Associação Cultural Sertão na Arte",
   "url": "https://sertaonaarte.com.br",
-  "logo": "https://sertaonaarte.com.br/assets/img/brand/logo-sertao-na-arte.webp",
+  "logo": "https://sertaonaarte.com.br/assets/img/brand/logo-rock-sertao-25-anos.webp",
   "email": "sertaonaarte@gmail.com",
   "foundingDate": "2011-02-01",
   "taxID": "13.304.024/0001-86",
@@ -66,11 +71,15 @@
 {
   "@context": "https://schema.org",
   "@type": "MusicEvent",
-  "name": "Festival Rock Sertão — Edição 25 Anos",
-  "description": "Festival gratuito de música independente, arte e atividades formativas realizado pela Associação Cultural Sertão na Arte em Nossa Senhora da Glória/SE.",
+  "name": "Festival Rock Sertão 25 Anos — Angra",
+  "startDate": "2026-12-12",
+  "description": "Edição comemorativa de 25 anos do Festival Rock Sertão com Angra em Nossa Senhora da Glória/SE, realizado pela Associação Cultural Sertão na Arte.",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "isAccessibleForFree": true,
-  "image": "https://sertaonaarte.com.br/assets/img/hero/rock-sertao-palco-principal.webp",
+  "image": "https://sertaonaarte.com.br/assets/img/brand/cartaz-rock-sertao-2026-angra.webp",
+  "performer": {
+    "@type": "MusicGroup",
+    "name": "Angra"
+  },
   "location": {
     "@type": "Place",
     "name": "Nossa Senhora da Glória",
@@ -94,8 +103,8 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
-        <img src="assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      <a class="site-brand" href="index.html" aria-label="Rock Sertão 25 Anos — Associação Cultural Sertão na Arte">
+        <img src="assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Rock Sertão 25 Anos" width="900" height="564" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
       </a>
 
       <nav class="site-nav" aria-label="Navegação principal">
@@ -109,9 +118,17 @@
         <a class="btn btn--primary btn--sm" href="#contato">Contato</a>
       </nav>
 
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-      </button>
+      <div class="site-header__controls">
+        <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false" title="Alternar tema claro/escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-toggle__text">Escuro</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -131,6 +148,11 @@
           <li><a class="mobile-drawer__link" href="paginas/transparencia.html"><span>Transparência</span></a></li>
       </ul>
       <a class="btn btn--primary" href="#contato">Entrar em contato</a>
+      <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle__text">Escuro</span>
+      </button>
       <div class="mobile-drawer__secondary">
         <a class="mobile-drawer__sublink" href="paginas/atividades.html">Atividades Formativas</a>
         <a class="mobile-drawer__sublink" href="paginas/galeria.html">Galeria de Fotos</a>
@@ -142,70 +164,76 @@
 
   <main id="conteudo-principal">
 
-    <!-- HERO -->
-    <section class="home-hero">
-      <div class="home-hero__media">
-        <img src="assets/img/hero/rock-sertao-palco-principal.webp" alt="Banda se apresentando no palco iluminado do Festival Rock Sertão em Nossa Senhora da Glória, Sergipe" width="1920" height="1280" srcset="assets/img/hero/rock-sertao-palco-principal-960.webp 960w, assets/img/hero/rock-sertao-palco-principal.webp 1920w" sizes="100vw" class="home-hero__img" loading="eager" fetchpriority="high" decoding="async">
-        <div class="home-hero__overlay" aria-hidden="true"></div>
-      </div>
-      <div class="container">
-        <div class="home-hero__content">
-          <p class="home-hero__kicker">Nossa Senhora da Glória/SE • Desde 2001</p>
-          <h1 class="home-hero__title">Sertão na <span>Arte</span></h1>
-          <p class="home-hero__lead">Música independente, cinema, literatura e formação cultural no sertão sergipano. Em 2026, celebramos os 25 anos do Festival Rock Sertão.</p>
-          <div class="home-hero__actions">
-            <a class="btn btn--primary" href="paginas/projetos/rock-sertao.html">Rock Sertão 25 Anos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <!-- HERO DE COLAGEM (PAPEL RASGADO + PINCELADA MOSTARDA + LOGO 25 ANOS) -->
+    <section class="collage-hero">
+      <div class="container collage-hero__grid">
+        <div class="stack-md">
+          <p class="eyebrow eyebrow--rust">Nossa Senhora da Glória/SE • Desde 2001</p>
+          <h1 class="collage-hero__title">Sertão na <span class="title-mark">Arte</span></h1>
+          <p class="collage-hero__lead">Música independente, cinema, literatura e formação cultural no sertão sergipano. Em 2026, celebramos os 25 anos do Festival Rock Sertão.</p>
+          <div class="collage-hero__actions">
+            <a class="btn btn--primary" href="#evento-angra">Rock Sertão 25 Anos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             <a class="btn btn--secondary" href="paginas/sobre.html">Conheça a Associação</a>
           </div>
+          <img src="assets/img/textures/pincelada-petroleo-ferrugem.webp" alt="" width="985" height="261" aria-hidden="true" class="brush-accent collage-hero__brush-accent" loading="lazy" decoding="async">
+        </div>
+
+        <div class="collage-hero__visual">
+          <img src="assets/img/textures/pincelada-mostarda.webp" alt="" width="875" height="230" aria-hidden="true" class="brush-accent collage-hero__stroke" loading="eager" fetchpriority="high" decoding="async">
+          <img src="assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Logo oficial Rock Sertão 25 Anos" width="900" height="564" class="collage-hero__logo" loading="eager" fetchpriority="high" decoding="async">
         </div>
       </div>
     </section>
 
-    <!-- CHAMADA PRINCIPAL DA EDIÇÃO 2026 -->
-    <section class="section">
+    <div class="torn-divider torn-divider--auto-ink" aria-hidden="true"></div>
+
+    <!-- DESTAQUE PRINCIPAL: CARTAZ OFICIAL ROCK SERTÃO 25 ANOS — ANGRA (28.jpg INTACTO) -->
+    <section class="section section--ink" id="evento-angra">
       <div class="container">
-        <div class="edition-spotlight">
-          <div class="stack-md">
-            <div>
-              <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Edição 2026 • Etapa II</span>
-              <h2 class="section-title">Festival Rock Sertão <span class="accent">25 Anos</span></h2>
-            </div>
-            <p class="text-secondary">A edição comemorativa de 25 anos do Rock Sertão já está em movimento com a Etapa II de Atividades Formativas — palestras, oficinas e workshops gratuitos nas Escolas Cícero e Manoel, fortalecendo músicos, estudantes e agentes culturais da região.</p>
-            <div class="schools-mini">
-              <div class="school-mini">
-                <img src="assets/img/rock-sertao-2026/escola-cicero.webp" alt="Atividades formativas na Escola Cícero em Nossa Senhora da Glória" width="900" height="1205" loading="lazy" decoding="async">
-                <span>Escola Cícero</span>
-              </div>
-              <div class="school-mini">
-                <img src="assets/img/rock-sertao-2026/escola-manoel.webp" alt="Atividades formativas na Escola Manoel em Nossa Senhora da Glória" width="900" height="1205" loading="lazy" decoding="async">
-                <span>Escola Manoel</span>
-              </div>
-            </div>
-            <div class="page-hero__actions">
-              <a class="btn btn--primary" href="paginas/atividades.html">Ver as 8 Atividades Formativas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              <a class="btn btn--secondary" href="https://forms.gle/UmU4osDJoecWEi447" target="_blank" rel="noopener noreferrer">Formulário de Inscrição <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-            </div>
+        <div class="section-header">
+          <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Edição Comemorativa 25 Anos</p>
+          <h2 class="section-title">Rock Sertão 25 Anos — <span class="title-mark">Angra</span></h2>
+          <p class="section-subtitle">12 de dezembro de 2026 em Nossa Senhora da Glória/SE. Confira as informações confirmadas da edição histórica de 25 anos.</p>
+        </div>
+
+        <div class="event-feature">
+          <div class="event-feature__poster">
+            <img src="assets/img/brand/cartaz-rock-sertao-2026-angra.webp" alt="Cartaz oficial Rock Sertão 25 Anos com Angra em 12 de dezembro de 2026 em Nossa Senhora da Glória, Sergipe" width="1080" height="1350" loading="eager" fetchpriority="high" decoding="async">
           </div>
-          <div class="edition-spotlight__media">
-            <img src="assets/img/rock-sertao-2026/publico-rock-sertao-2026.webp" alt="Público celebrando o Festival Rock Sertão 2026" width="1280" height="853" loading="lazy" decoding="async">
+          <div class="stack-md">
+            <span class="status-badge status-badge--soon">12 de Dezembro de 2026</span>
+            <h3 class="event-feature__title">Angra no Festival Rock Sertão</h3>
+            <p class="text-secondary">Realizado desde 2001 pela Associação Cultural Sertão na Arte, o Festival Rock Sertão celebra 25 anos de resistência, palco autoral e formação cultural no sertão sergipano.</p>
+            <ul class="event-facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg><span><strong>Data:</strong> 12 de dezembro de 2026</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><strong>Local:</strong> Nossa Senhora da Glória/SE — [PREENCHER: praça/endereço do palco]</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span><strong>Horário e Programação:</strong> [PREENCHER]</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg><span><strong>Ingressos / Acesso:</strong> [PREENCHER]</span></li>
+            </ul>
+            <div class="page-hero__actions">
+              <a class="btn btn--primary" href="paginas/projetos/rock-sertao.html">História e Detalhes do Festival <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              <a class="btn btn--secondary" href="paginas/atividades.html">Ver Atividades Formativas</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- O QUE FAZEMOS + NÚMEROS -->
-    <section class="section section--alt">
+    <div class="torn-divider torn-divider--auto-ink torn-divider--flip" aria-hidden="true"></div>
+
+    <!-- O QUE FAZEMOS + NÚMEROS + PROJETOS -->
+    <section class="section">
       <div class="container">
         <div class="section-header section-header--row">
           <div>
-            <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Quem Somos e O Que Fazemos</span>
-            <h2 class="section-title">Cultura contínua no <span class="accent">sertão sergipano</span></h2>
-            <p class="section-subtitle">Atuante desde 2010 e formalizada em 2011, a Associação Cultural Sertão na Arte articula festivais, cinema, literatura e formação continuada para ampliar acesso e circulação cultural no interior de Sergipe.</p>
+            <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Quem Somos e O Que Fazemos</p>
+            <h2 class="section-title">Cultura contínua no <span class="title-mark">sertão</span></h2>
+            <p class="section-subtitle">Atuante desde 2010 e formalizada em 01 de fevereiro de 2011, a Associação Cultural Sertão na Arte articula festivais, cinema, literatura e formação continuada em Nossa Senhora da Glória/SE.</p>
           </div>
           <a class="btn btn--secondary" href="paginas/sobre.html">História e Diretoria <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
 
-        <div class="stats-strip stats-strip--4" aria-label="Indicadores da Associação Cultural Sertão na Arte">
+        <div class="stats-strip stats-strip--4" aria-label="Indicadores institucionais">
           <div class="stat-item">
             <strong class="stat-item__value">25 anos</strong>
             <span class="stat-item__label">de história do Festival Rock Sertão (desde 2001)</span>
@@ -216,7 +244,7 @@
           </div>
           <div class="stat-item">
             <strong class="stat-item__value">6 frentes</strong>
-            <span class="stat-item__label">de linguagens artísticas e parcerias integradas</span>
+            <span class="stat-item__label">de linguagens artísticas e cooperação em rede</span>
           </div>
           <div class="stat-item">
             <strong class="stat-item__value">8 ações</strong>
@@ -232,7 +260,7 @@
             </div>
             <div class="media-card__body">
               <h3 class="media-card__title">Festival Rock Sertão</h3>
-              <p class="media-card__desc">Realizado desde 2001, é um dos principais encontros de música independente do Nordeste, unindo palco autoral, oficinas e acesso gratuito.</p>
+              <p class="media-card__desc">Realizado desde 2001, é um dos principais encontros de música independente do Nordeste, unindo palco autoral, formação e memória coletiva.</p>
               <div class="media-card__footer">
                 <a class="btn btn--ghost btn--sm" href="paginas/projetos/rock-sertao.html">Explorar festival <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
               </div>
@@ -246,7 +274,7 @@
             </div>
             <div class="media-card__body">
               <h3 class="media-card__title">Cine Sertão na Arte</h3>
-              <p class="media-card__desc">Difusão audiovisual com sessões abertas, debates, mediação cultural e oficinas que aproximam o público de novas narrativas no interior.</p>
+              <p class="media-card__desc">Difusão audiovisual com sessões abertas, debates, mediação cultural e oficinas que aproximam público, território e criação.</p>
               <div class="media-card__footer">
                 <a class="btn btn--ghost btn--sm" href="paginas/projetos/cine-sertao-na-arte.html">Conhecer projeto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
               </div>
@@ -260,7 +288,7 @@
             </div>
             <div class="media-card__body">
               <h3 class="media-card__title">Circuito Formativo</h3>
-              <p class="media-card__desc">Oficinas, workshops e capacitações práticas em música, audiovisual e gestão cultural voltadas para artistas, coletivos e agentes locais.</p>
+              <p class="media-card__desc">Oficinas, workshops e capacitações práticas em música, audiovisual e gestão cultural voltadas para artistas e agentes locais.</p>
               <div class="media-card__footer">
                 <a class="btn btn--ghost btn--sm" href="paginas/projetos/circuito-formativo.html">Ver circuito <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
               </div>
@@ -271,53 +299,64 @@
     </section>
 
     <!-- AVISOS, EDITAIS E ARQUIVO -->
-    <section class="section" id="avisos">
+    <section class="section section--alt" id="avisos">
       <div class="container">
         <div class="section-header section-header--row">
           <div>
-            <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg> Avisos e Editais</span>
-            <h2 class="section-title">Central de <span class="accent">Comunicados</span></h2>
-            <p class="section-subtitle">Acompanhe o status das chamadas públicas, etapas formativas e o arquivo oficial de editais e resultados.</p>
+            <p class="eyebrow eyebrow--rust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg> Avisos e Editais</p>
+            <h2 class="section-title">Central de Comunicados</h2>
+            <p class="section-subtitle">Acompanhe o andamento das etapas de 2026 e acesse o arquivo público de editais e resultados anteriores.</p>
           </div>
           <a class="btn btn--secondary" href="paginas/documentos.html#editais">Arquivo de Editais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
 
         <div class="grid grid--3">
-          <article class="notice-card notice-card--open">
+          <article class="notice-card notice-card--open card--torn card--tilted-left">
             <div class="notice-card__meta">
               <span class="status-badge status-badge--open">Aberto</span>
-              <span class="notice-card__date">Edição 2026</span>
+              <span class="notice-card__date">Etapa II • 2026</span>
             </div>
-            <h3 class="notice-card__title">Atividades Formativas — Etapa II</h3>
-            <p class="notice-card__text">Palestras, oficinas e workshops gratuitos nas Escolas Cícero e Manoel, integrando a programação dos 25 anos do Rock Sertão.</p>
+            <h3 class="notice-card__title">Atividades Formativas</h3>
+            <p class="notice-card__text">Palestras, oficinas e workshops gratuitos nas Escolas Cícero e Manoel, integrando os 25 anos do Rock Sertão.</p>
+            <div class="schools-mini">
+              <div class="school-mini">
+                <img src="assets/img/rock-sertao-2026/escola-cicero.webp" alt="Escola Cícero — Atividades Formativas Rock Sertão 2026" width="900" height="1205" loading="lazy" decoding="async">
+                <span>Escola Cícero</span>
+              </div>
+              <div class="school-mini">
+                <img src="assets/img/rock-sertao-2026/escola-manoel.webp" alt="Escola Manoel — Atividades Formativas Rock Sertão 2026" width="900" height="1205" loading="lazy" decoding="async">
+                <span>Escola Manoel</span>
+              </div>
+            </div>
             <div class="notice-card__actions">
-              <a class="btn btn--primary btn--sm" href="paginas/atividades.html">Ver programação</a>
+              <a class="btn btn--primary btn--sm" href="paginas/atividades.html">Ver as 8 atividades</a>
               <a class="btn btn--ghost btn--sm" href="https://forms.gle/UmU4osDJoecWEi447" target="_blank" rel="noopener noreferrer">Inscrever-se</a>
             </div>
           </article>
 
-          <article class="notice-card notice-card--closed">
+          <article class="notice-card card--torn">
             <div class="notice-card__meta">
-              <span class="status-badge status-badge--closed">Encerrado</span>
-              <span class="notice-card__date">15/04/2026</span>
+              <span class="status-badge status-badge--soon">Em breve</span>
+              <span class="notice-card__date">12/12/2026</span>
             </div>
-            <h3 class="notice-card__title">Votação Popular — Quero Tocar 2026</h3>
-            <p class="notice-card__text">A votação popular entre as 6 bandas selecionadas pela curadoria foi encerrada em 15 de abril de 2026. Consulte as bandas e informações da etapa.</p>
+            <h3 class="notice-card__title">Programação e Horários</h3>
+            <p class="notice-card__text">As informações completas de horários, estrutura e acesso da edição de 25 anos em Nossa Senhora da Glória/SE serão publicadas aqui. [PREENCHER]</p>
             <div class="notice-card__actions">
-              <a class="btn btn--ghost btn--sm" href="paginas/votacao.html">Ver detalhes da etapa</a>
+              <a class="btn btn--ghost btn--sm" href="paginas/projetos/rock-sertao.html">Página do festival</a>
             </div>
           </article>
 
-          <article class="notice-card notice-card--closed">
+          <article class="notice-card notice-card--closed card--tilted-right">
             <div class="notice-card__meta">
               <span class="status-badge status-badge--closed">Encerrado</span>
-              <span class="notice-card__date">13/03/2026</span>
+              <span class="notice-card__date">Mar–Abr/2026</span>
             </div>
-            <h3 class="notice-card__title">Inscrições Quero Tocar 2026</h3>
-            <p class="notice-card__text">As inscrições foram encerradas em 13 de março de 2026. O edital, retificações, Anexo I e o resultado da curadoria seguem disponíveis para consulta pública.</p>
+            <h3 class="notice-card__title">Quero Tocar e Votação 2026</h3>
+            <p class="notice-card__text">Inscrições encerradas em 13/03/2026 e votação popular encerrada em 15/04/2026. Os editais, retificações e resultado da curadoria seguem no arquivo público.</p>
             <div class="notice-card__actions">
-              <a class="btn btn--ghost btn--sm" href="documentos/Resultado_Curadoria_Quero_Tocar_Rock_Sertao_2026 .pdf" target="_blank" rel="noopener noreferrer">Resultado da curadoria</a>
-              <a class="btn btn--ghost btn--sm" href="paginas/quero-tocar.html">Ver editais</a>
+              <a class="btn btn--ghost btn--sm" href="documentos/Resultado_Curadoria_Quero_Tocar_Rock_Sertao_2026 .pdf" target="_blank" rel="noopener noreferrer">Curadoria (PDF)</a>
+              <a class="btn btn--ghost btn--sm" href="paginas/votacao.html">Ver etapa</a>
+              <a class="btn btn--ghost btn--sm" href="paginas/quero-tocar.html">Editais</a>
             </div>
           </article>
         </div>
@@ -325,12 +364,12 @@
     </section>
 
     <!-- VÍDEOS (COM FACADE DE PERFORMANCE) -->
-    <section class="section section--alt" id="videos">
+    <section class="section" id="videos">
       <div class="container">
         <div class="section-header section-header--row">
           <div>
-            <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg> Audiovisual</span>
-            <h2 class="section-title">Rock Sertão em <span class="accent">Movimento</span></h2>
+            <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg> Audiovisual</p>
+            <h2 class="section-title">Rock Sertão em <span class="title-mark">Movimento</span></h2>
             <p class="section-subtitle">Registros de palco, bastidores e memória audiovisual publicados no canal da Associação Cultural Sertão na Arte.</p>
           </div>
           <a class="btn btn--secondary" href="paginas/galeria.html">Ver Galeria de Fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -368,35 +407,17 @@
       </div>
     </section>
 
-    <!-- PARCEIROS E APOIO -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg> Realização e Apoio</span>
-            <h2 class="section-title">Rede de <span class="accent">Parcerias</span></h2>
-            <p class="section-subtitle">Iniciativas viabilizadas em rede com instituições públicas, fomento cultural, universidades, coletivos e apoiadores locais.</p>
-          </div>
-          <a class="btn btn--secondary" href="paginas/parceria.html">Conheça nossas parcerias <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </div>
-
-        <div class="partners-banner">
-          <img src="assets/img/brand/regua-marcas-2026.webp" alt="Apoio: Faleai, Portal Sou de Sergipe, Netglória, Portal Itnet e Prefeitura de Nossa Senhora da Glória. Realização: Sertão na Arte, Funcap, Governo de Sergipe, Sistema Nacional de Cultura, Política Nacional Aldir Blanc, Ministério da Cultura e Governo Federal." width="1400" height="353" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
+    <!-- CONTATO + SELO TEM ROCK NO SERTÃO -->
     <section class="section section--alt" id="contato">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Fale Conosco</span>
-          <h2 class="section-title">Entre em <span class="accent">Contato</span></h2>
+          <p class="eyebrow eyebrow--rust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Fale Conosco</p>
+          <h2 class="section-title">Entre em Contato</h2>
           <p class="section-subtitle">Dúvidas sobre o festival, atividades formativas, parcerias ou imprensa? Envie sua mensagem ou fale diretamente pelos nossos canais oficiais.</p>
         </div>
 
         <div class="contact-layout">
-          <div class="card stack-md">
+          <div class="card card--poster stack-md">
             <h3>Informações Institucionais</h3>
             <ul class="contact-info-list">
               <li class="contact-info-item">
@@ -421,9 +442,19 @@
                 </div>
               </li>
             </ul>
+
+            <div class="contact-brand-seal">
+              <div class="brand-patch">
+                <img src="assets/img/brand/logo-tem-rock-no-sertao-cactos.webp" alt="Selo Tem Rock no Sertão" width="533" height="541" class="contact-brand-seal__img" loading="lazy" decoding="async">
+              </div>
+              <div class="stack-sm">
+                <p class="text-xs-strong">Nossa Senhora da Glória / SE</p>
+                <p class="text-sm text-secondary">Cultura independente, território e formação continuada.</p>
+              </div>
+            </div>
           </div>
 
-          <div class="card">
+          <div class="card card--poster">
             <form class="form" id="contact-form" action="https://formspree.io/f/xjgevepw" method="POST" novalidate>
               <input class="form__honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
@@ -461,14 +492,19 @@
         </div>
       </div>
     </section>
+
+    <section class="pnab-strip" aria-label="Apoio e realização institucional">
+      <img src="assets/img/brand/faixa-marcas-pnab-2026.webp" alt="Realização e apoio: Associação Cultural Sertão na Arte, itnet Telecom, Rádio 104,9 FM Boca da Mata, Departamento Municipal de Cultura, Secretaria Municipal de Educação e Cultura, Prefeitura de Nossa Senhora da Glória, FUNCAP Fundação de Cultura e Arte Aperipê de Sergipe, Secretaria Especial da Cultura, Governo do Estado de Sergipe, Sistema Nacional de Cultura (SNC), Política Nacional Aldir Blanc de Fomento à Cultura, Ministério da Cultura e Governo Federal Brasil." width="1200" height="195" class="pnab-strip__img" loading="lazy" decoding="async">
+      <p class="pnab-strip__text"><strong>Realização e Apoio:</strong> Associação Cultural Sertão na Arte · itnet Telecom · Rádio 104,9 FM Boca da Mata · Departamento Municipal de Cultura · Secretaria Municipal de Educação e Cultura · Prefeitura de Nossa Senhora da Glória · FUNCAP · Secretaria Especial da Cultura · Governo do Estado de Sergipe · Sistema Nacional de Cultura (SNC) · Política Nacional Aldir Blanc · Ministério da Cultura · Governo do Brasil.</p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
-          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <p class="footer-col__title">Associação Cultural Sertão na Arte</p>
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão (25 anos em 2026) e de ações permanentes de formação e difusão artística.</p>
           <div class="social-links">
             <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -527,6 +563,7 @@
     <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
   </div>
   <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="assets/js/theme.js" defer></script>
   <script src="assets/js/accessibility.js" defer></script>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/youtube-facade.js" defer></script>

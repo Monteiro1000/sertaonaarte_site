@@ -362,6 +362,10 @@
   display: block;
 }
 
+.event-feature__title {
+  font-size: var(--text-2xl);
+}
+
 .event-facts {
   list-style: none;
   display: grid;
@@ -830,9 +834,11 @@
 .data-table th {
   text-align: left;
   padding: var(--space-4);
-  font-family: var(--font-display);
-  font-size: var(--text-base);
-  letter-spacing: 0.05em;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   color: var(--text-primary);
 }
 

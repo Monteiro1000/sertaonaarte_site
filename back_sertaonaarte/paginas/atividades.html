@@ -1,12 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Atividades Formativas — Rock Sertão 25 Anos | Sertão na Arte</title>
   <meta name="description" content="Conheça as 8 oficinas, workshops e palestras da Etapa II de Atividades Formativas do Festival Rock Sertão 25 Anos em Nossa Senhora da Glória/SE.">
-  <meta name="theme-color" content="#0f0d0b">
+  <meta name="theme-color" content="#efe2c7">
   <link rel="canonical" href="https://sertaonaarte.com.br/paginas/atividades.html">
+
+  <!-- Anti-FOUC: abre sempre em CLARO em toda nova visita (ignora prefers-color-scheme) -->
+  <script>
+    (function(){try{var t=sessionStorage.getItem('sna_session_theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+  </script>
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website">
@@ -26,10 +31,10 @@
   <link rel="icon" type="image/png" href="../assets/img/brand/favicon.png">
   <link rel="apple-touch-icon" href="../assets/img/brand/favicon.png">
 
-  <!-- Tipografia (font-display: swap) -->
+  <!-- Tipografia oficial: Anton + Plus Jakarta Sans (font-display: swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Design System Modular -->
   <link rel="stylesheet" href="../assets/css/tokens.css">
@@ -44,8 +49,8 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="../index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
-        <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      <a class="site-brand" href="../index.html" aria-label="Rock Sertão 25 Anos — Associação Cultural Sertão na Arte">
+        <img src="../assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Rock Sertão 25 Anos" width="900" height="564" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
       </a>
 
       <nav class="site-nav" aria-label="Navegação principal">
@@ -59,9 +64,17 @@
         <a class="btn btn--primary btn--sm" href="../index.html#contato">Contato</a>
       </nav>
 
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-      </button>
+      <div class="site-header__controls">
+        <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false" title="Alternar tema claro/escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-toggle__text">Escuro</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -81,6 +94,11 @@
           <li><a class="mobile-drawer__link" href="../paginas/transparencia.html"><span>Transparência</span></a></li>
       </ul>
       <a class="btn btn--primary" href="../index.html#contato">Entrar em contato</a>
+      <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle__text">Escuro</span>
+      </button>
       <div class="mobile-drawer__secondary">
         <a class="mobile-drawer__sublink" href="../paginas/atividades.html">Atividades Formativas</a>
         <a class="mobile-drawer__sublink" href="../paginas/galeria.html">Galeria de Fotos</a>
@@ -103,8 +121,8 @@
 
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Rock Sertão 25 Anos • Etapa II</span>
-        <h1 class="page-hero__title">Atividades Formativas</h1>
+        <p class="eyebrow eyebrow--rust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Rock Sertão 25 Anos • Etapa II</p>
+        <h1 class="page-hero__title">Atividades <span class="title-mark">Formativas</span></h1>
         <p class="page-hero__lead">Oficinas, workshops e palestras gratuitas que capacitam artistas, estudantes, músicos e produtores culturais para fortalecer a cena local.</p>
         <div class="page-hero__actions">
           <a class="btn btn--primary" href="https://forms.gle/UmU4osDJoecWEi447" target="_blank" rel="noopener noreferrer">Inscrever-se nas Atividades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
@@ -243,46 +261,21 @@
     <section class="section section--alt">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Agenda Anual</span>
-          <h2 class="section-title">Frentes Permanentes da <span class="accent">Associação</span></h2>
+          <p class="eyebrow">Agenda Anual</p>
+          <h2 class="section-title">Frentes Permanentes da Associação</h2>
           <p class="section-subtitle">Além da Etapa II do Rock Sertão, a associação mantém uma agenda anual que combina grandes eventos, formação contínua e ações comunitárias.</p>
         </div>
         <div class="grid grid--3">
-          <article class="card stack-sm">
-            <span class="eyebrow">Festival</span>
-            <h3>Festival Rock Sertão</h3>
-            <p class="text-secondary">Plataforma de circulação para música independente, encontros criativos e fortalecimento da cena regional.</p>
-          </article>
-          <article class="card stack-sm">
-            <span class="eyebrow">Audiovisual</span>
-            <h3>Mostras de Cinema</h3>
-            <p class="text-secondary">Exibições temáticas e debates para ampliar repertório e acesso ao cinema no interior.</p>
-          </article>
-          <article class="card stack-sm">
-            <span class="eyebrow">Formação</span>
-            <h3>Oficinas e Cursos</h3>
-            <p class="text-secondary">Capacitações práticas voltadas para criação artística, gestão cultural e profissionalização.</p>
-          </article>
-          <article class="card stack-sm">
-            <span class="eyebrow">Literatura</span>
-            <h3>Rodas de Leitura</h3>
-            <p class="text-secondary">Mediação e fruição literária como ferramenta de cidadania cultural e pensamento crítico.</p>
-          </article>
-          <article class="card stack-sm">
-            <span class="eyebrow">Rede</span>
-            <h3>Encontros Formativos</h3>
-            <p class="text-secondary">Trocas entre artistas, educadores e agentes para construir soluções coletivas de território.</p>
-          </article>
-          <article class="card stack-sm">
-            <span class="eyebrow">Comunidade</span>
-            <h3>Programações Semanais</h3>
-            <p class="text-secondary">Ações recorrentes que mantêm presença cultural ativa ao longo de todo o ano.</p>
-          </article>
+          <article class="card stack-sm"><p class="eyebrow">Festival</p><h3>Festival Rock Sertão</h3><p class="text-secondary text-sm">Plataforma de circulação para música independente, encontros criativos e fortalecimento da cena regional.</p></article>
+          <article class="card stack-sm"><p class="eyebrow">Audiovisual</p><h3>Mostras de Cinema</h3><p class="text-secondary text-sm">Exibições temáticas e debates para ampliar repertório e acesso ao cinema no interior.</p></article>
+          <article class="card stack-sm"><p class="eyebrow">Formação</p><h3>Oficinas e Cursos</h3><p class="text-secondary text-sm">Capacitações práticas voltadas para criação artística, gestão cultural e profissionalização.</p></article>
+          <article class="card stack-sm"><p class="eyebrow">Literatura</p><h3>Rodas de Leitura</h3><p class="text-secondary text-sm">Mediação e fruição literária como ferramenta de cidadania cultural e pensamento crítico.</p></article>
+          <article class="card stack-sm"><p class="eyebrow">Rede</p><h3>Encontros Formativos</h3><p class="text-secondary text-sm">Trocas entre artistas, educadores e agentes para construir soluções coletivas de território.</p></article>
+          <article class="card stack-sm"><p class="eyebrow">Comunidade</p><h3>Programações Semanais</h3><p class="text-secondary text-sm">Ações recorrentes que mantêm presença cultural ativa ao longo de todo o ano.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Modal único reutilizável (carrega imagens sob demanda) -->
     <div class="modal" id="atividade-modal" role="dialog" aria-modal="true" aria-labelledby="atividade-modal-title" aria-hidden="true">
       <div class="modal__dialog">
         <div class="modal__header">
@@ -307,14 +300,19 @@
         </div>
       </div>
     </div>
+
+    <section class="pnab-strip" aria-label="Apoio e realização institucional">
+      <img src="../assets/img/brand/faixa-marcas-pnab-2026.webp" alt="Realização e apoio: Associação Cultural Sertão na Arte, itnet Telecom, Rádio 104,9 FM Boca da Mata, Departamento Municipal de Cultura, Secretaria Municipal de Educação e Cultura, Prefeitura de Nossa Senhora da Glória, FUNCAP Fundação de Cultura e Arte Aperipê de Sergipe, Secretaria Especial da Cultura, Governo do Estado de Sergipe, Sistema Nacional de Cultura (SNC), Política Nacional Aldir Blanc de Fomento à Cultura, Ministério da Cultura e Governo Federal Brasil." width="1200" height="195" class="pnab-strip__img" loading="lazy" decoding="async">
+      <p class="pnab-strip__text"><strong>Realização e Apoio:</strong> Associação Cultural Sertão na Arte · itnet Telecom · Rádio 104,9 FM Boca da Mata · Departamento Municipal de Cultura · Secretaria Municipal de Educação e Cultura · Prefeitura de Nossa Senhora da Glória · FUNCAP · Secretaria Especial da Cultura · Governo do Estado de Sergipe · Sistema Nacional de Cultura (SNC) · Política Nacional Aldir Blanc · Ministério da Cultura · Governo do Brasil.</p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
-          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <p class="footer-col__title">Associação Cultural Sertão na Arte</p>
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão (25 anos em 2026) e de ações permanentes de formação e difusão artística.</p>
           <div class="social-links">
             <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -373,6 +371,7 @@
     <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
   </div>
   <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="../assets/js/theme.js" defer></script>
   <script src="../assets/js/accessibility.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
   <script src="../assets/js/gallery.js" defer></script>

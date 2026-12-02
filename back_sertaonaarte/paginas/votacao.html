@@ -1,12 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Votação Popular Encerrada — Quero Tocar 2026 | Sertão na Arte</title>
   <meta name="description" content="A votação popular do Quero Tocar 2026 foi encerrada em 15 de abril de 2026. Confira o período e as 6 bandas selecionadas pela curadoria.">
-  <meta name="theme-color" content="#0f0d0b">
+  <meta name="theme-color" content="#efe2c7">
   <link rel="canonical" href="https://sertaonaarte.com.br/paginas/votacao.html">
+
+  <!-- Anti-FOUC: abre sempre em CLARO em toda nova visita (ignora prefers-color-scheme) -->
+  <script>
+    (function(){try{var t=sessionStorage.getItem('sna_session_theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+  </script>
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website">
@@ -26,10 +31,10 @@
   <link rel="icon" type="image/png" href="../assets/img/brand/favicon.png">
   <link rel="apple-touch-icon" href="../assets/img/brand/favicon.png">
 
-  <!-- Tipografia (font-display: swap) -->
+  <!-- Tipografia oficial: Anton + Plus Jakarta Sans (font-display: swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Design System Modular -->
   <link rel="stylesheet" href="../assets/css/tokens.css">
@@ -44,8 +49,8 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="../index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
-        <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      <a class="site-brand" href="../index.html" aria-label="Rock Sertão 25 Anos — Associação Cultural Sertão na Arte">
+        <img src="../assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Rock Sertão 25 Anos" width="900" height="564" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
       </a>
 
       <nav class="site-nav" aria-label="Navegação principal">
@@ -59,9 +64,17 @@
         <a class="btn btn--primary btn--sm" href="../index.html#contato">Contato</a>
       </nav>
 
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-      </button>
+      <div class="site-header__controls">
+        <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false" title="Alternar tema claro/escuro">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span class="theme-toggle__text">Escuro</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -81,6 +94,11 @@
           <li><a class="mobile-drawer__link" href="../paginas/transparencia.html"><span>Transparência</span></a></li>
       </ul>
       <a class="btn btn--primary" href="../index.html#contato">Entrar em contato</a>
+      <button type="button" class="theme-toggle" aria-label="Alternar para tema escuro" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle__text">Escuro</span>
+      </button>
       <div class="mobile-drawer__secondary">
         <a class="mobile-drawer__sublink" href="../paginas/atividades.html">Atividades Formativas</a>
         <a class="mobile-drawer__sublink" href="../paginas/galeria.html">Galeria de Fotos</a>
@@ -119,32 +137,23 @@
             <h2>Etapa Concluída</h2>
             <p class="text-secondary">Entre 30 de março e 15 de abril de 2026, o público votou entre as 6 bandas selecionadas pela curadoria. O resultado oficial será divulgado nos canais da Associação Cultural Sertão na Arte.</p>
             <div class="stats-strip stats-strip--3">
-              <div class="stat-item">
-                <strong class="stat-item__value">30/03–15/04</strong>
-                <span class="stat-item__label">Período de votação (2026)</span>
-              </div>
-              <div class="stat-item">
-                <strong class="stat-item__value">1 voto</strong>
-                <span class="stat-item__label">por pessoa com e-mail validado</span>
-              </div>
-              <div class="stat-item">
-                <strong class="stat-item__value">6 bandas</strong>
-                <span class="stat-item__label">selecionadas pela curadoria</span>
-              </div>
+              <div class="stat-item"><strong class="stat-item__value">30/03–15/04</strong><span class="stat-item__label">Período de votação (2026)</span></div>
+              <div class="stat-item"><strong class="stat-item__value">1 voto</strong><span class="stat-item__label">por pessoa com e-mail validado</span></div>
+              <div class="stat-item"><strong class="stat-item__value">6 bandas</strong><span class="stat-item__label">selecionadas pela curadoria</span></div>
             </div>
           </div>
         </div>
 
         <div class="stack-md">
           <div class="section-header mb-4">
-            <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Curadoria 2026</span>
-            <h2 class="section-title">Bandas <span class="accent">Participantes</span></h2>
+            <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Curadoria 2026</p>
+            <h2 class="section-title">Bandas Participantes</h2>
           </div>
 
           <div class="grid grid--3">
             
             <article class="card stack-sm">
-              <span class="eyebrow">Rock, Metal</span>
+              <p class="eyebrow eyebrow--rust">Rock, Metal</p>
               <h3>AETHERIA</h3>
               <p class="text-muted text-xs-strong">N. Sra. do Socorro</p>
               <p class="text-secondary text-sm">Formada em janeiro de 2025, a banda reúne cinco integrantes naturais de Sergipe, com forte influência do rock e do nu metal dos anos 2000, além do metal da década de 1980.</p>
@@ -154,7 +163,7 @@
               </div>
             </article>
             <article class="card stack-sm">
-              <span class="eyebrow">Rock Alternativo</span>
+              <p class="eyebrow eyebrow--rust">Rock Alternativo</p>
               <h3>ANA BERTOZZO</h3>
               <p class="text-muted text-xs-strong">Barra dos Coqueiros</p>
               <p class="text-secondary text-sm">Artista sergipana que atua profissionalmente na música desde 1997, consolidando sua trajetória autoral no cenário independente. Integra música e artes visuais em suas apresentações.</p>
@@ -164,7 +173,7 @@
               </div>
             </article>
             <article class="card stack-sm">
-              <span class="eyebrow">Rock</span>
+              <p class="eyebrow eyebrow--rust">Rock</p>
               <h3>DRENNA</h3>
               <p class="text-muted text-xs-strong">Rio de Janeiro</p>
               <p class="text-secondary text-sm">Artista independente nascida no Complexo do Alemão (RJ). Cantora, musicista e compositora periférica, com 11 anos de carreira, 2 discos lançados e participações em grandes festivais como Rock in Rio.</p>
@@ -174,7 +183,7 @@
               </div>
             </article>
             <article class="card stack-sm">
-              <span class="eyebrow">Punk, Hardcore, Crossover/Thrash</span>
+              <p class="eyebrow eyebrow--rust">Punk, Hardcore, Crossover/Thrash</p>
               <h3>KARNE KRUA</h3>
               <p class="text-muted text-xs-strong">Aracaju</p>
               <p class="text-secondary text-sm">Com 41 anos de carreira, a banda apresenta um show de alta energia, com repertório totalmente autoral de fundamento político-social, buscando alertar o público sobre questões ambientais e promover reflexões por meio da música de protesto.</p>
@@ -184,7 +193,7 @@
               </div>
             </article>
             <article class="card stack-sm">
-              <span class="eyebrow">Rock, Indie, Eletrônico</span>
+              <p class="eyebrow eyebrow--rust">Rock, Indie, Eletrônico</p>
               <h3>SANDYALE</h3>
               <p class="text-muted text-xs-strong">Aracaju</p>
               <p class="text-secondary text-sm">Cantora, compositora e performer sergipana com 10 anos de trajetória na música autoral independente. Sua sonoridade combina rock alternativo, eletrônico sujo, poesia visceral e raízes nordestinas.</p>
@@ -194,7 +203,7 @@
               </div>
             </article>
             <article class="card stack-sm">
-              <span class="eyebrow">Rock Alternativo</span>
+              <p class="eyebrow eyebrow--rust">Rock Alternativo</p>
               <h3>THE NICKS</h3>
               <p class="text-muted text-xs-strong">Aracaju</p>
               <p class="text-secondary text-sm">Banda surgida em 2023, aposta na nostalgia dos anos 2000 como conceito principal, mesclando composições próprias e covers de Paramore, Evanescence e outras vertentes do rock.</p>
@@ -207,14 +216,19 @@
         </div>
       </div>
     </section>
+
+    <section class="pnab-strip" aria-label="Apoio e realização institucional">
+      <img src="../assets/img/brand/faixa-marcas-pnab-2026.webp" alt="Realização e apoio: Associação Cultural Sertão na Arte, itnet Telecom, Rádio 104,9 FM Boca da Mata, Departamento Municipal de Cultura, Secretaria Municipal de Educação e Cultura, Prefeitura de Nossa Senhora da Glória, FUNCAP Fundação de Cultura e Arte Aperipê de Sergipe, Secretaria Especial da Cultura, Governo do Estado de Sergipe, Sistema Nacional de Cultura (SNC), Política Nacional Aldir Blanc de Fomento à Cultura, Ministério da Cultura e Governo Federal Brasil." width="1200" height="195" class="pnab-strip__img" loading="lazy" decoding="async">
+      <p class="pnab-strip__text"><strong>Realização e Apoio:</strong> Associação Cultural Sertão na Arte · itnet Telecom · Rádio 104,9 FM Boca da Mata · Departamento Municipal de Cultura · Secretaria Municipal de Educação e Cultura · Prefeitura de Nossa Senhora da Glória · FUNCAP · Secretaria Especial da Cultura · Governo do Estado de Sergipe · Sistema Nacional de Cultura (SNC) · Política Nacional Aldir Blanc · Ministério da Cultura · Governo do Brasil.</p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
-          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <p class="footer-col__title">Associação Cultural Sertão na Arte</p>
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão (25 anos em 2026) e de ações permanentes de formação e difusão artística.</p>
           <div class="social-links">
             <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -273,6 +287,7 @@
     <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
   </div>
   <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="../assets/js/theme.js" defer></script>
   <script src="../assets/js/accessibility.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
 </body>
