@@ -1,182 +1,249 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=9">
-    <link rel="icon" href="../marcas/lOGO SERTAO NA ARTE PNG.png" type="image/png">
-    <title>Projetos</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos Culturais | Associação Cultural Sertão na Arte</title>
+  <meta name="description" content="Conheça os projetos realizados pela Associação Cultural Sertão na Arte: Festival Rock Sertão, Cine Sertão na Arte, Circuito Formativo e Atividades Formativas.">
+  <meta name="theme-color" content="#0f0d0b">
+  <link rel="canonical" href="https://sertaonaarte.com.br/paginas/projetos.html">
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Associação Cultural Sertão na Arte">
+  <meta property="og:title" content="Projetos Culturais | Associação Cultural Sertão na Arte">
+  <meta property="og:description" content="Conheça os projetos realizados pela Associação Cultural Sertão na Arte: Festival Rock Sertão, Cine Sertão na Arte, Circuito Formativo e Atividades Formativas.">
+  <meta property="og:url" content="https://sertaonaarte.com.br/paginas/projetos.html">
+  <meta property="og:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projetos Culturais | Associação Cultural Sertão na Arte">
+  <meta name="twitter:description" content="Conheça os projetos realizados pela Associação Cultural Sertão na Arte: Festival Rock Sertão, Cine Sertão na Arte, Circuito Formativo e Atividades Formativas.">
+  <meta name="twitter:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
+
+  <link rel="icon" type="image/png" href="../assets/img/brand/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/brand/favicon.png">
+
+  <!-- Tipografia (font-display: swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Design System Modular -->
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+
 </head>
 <body>
-    
-   <nav>
-    <div class="nav-container">
-        <div class="logo-section">
-            <div class="logo-placeholder">
-                    
-            </div>
-           
-        <div class="nav-links">
-            <a href="../index.html" class="nav-link">Início</a>
-            <a href="../index.html#quem-somos" class="nav-link">Quem Somos</a>
-            <a href="./documentos.html" class="nav-link">Documentos</a>
-            <a href="./projetos.html" class="nav-link">Projetos</a>
-            <a href="../index.html#atividades" class="nav-link">Atividades</a>
-            <a href="../index.html#galeria" class="nav-link">Galeria</a>
-            <a href="./parceria.html" class="nav-link">Parcerias</a>
-            <a href="./transparencia.html" class="nav-link">Transparência</a>
-            <a href="../index.html#contato" class="btn-contact">Contato</a>
-        </div>
-        
-    </div>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-    <button class="mobile-menu-btn" id="mobile-menu-btn">
-            <svg fill="none" stroke="currentColor" viewbox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-    </button>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
+        <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../index.html">Início</a></li>
+          <li><a class="site-nav__link" href="../paginas/projetos/rock-sertao.html">Rock Sertão</a></li>
+          <li><a class="site-nav__link" href="../paginas/sobre.html">Sobre</a></li>
+          <li><a class="site-nav__link" href="../paginas/projetos.html" aria-current="page">Projetos</a></li>
+          <li><a class="site-nav__link" href="../paginas/transparencia.html">Transparência</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="../index.html#contato">Contato</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__panel" aria-label="Menu mobile">
+      <div class="mobile-drawer__header">
+        <span class="mobile-drawer__title">Navegação</span>
+        <button type="button" class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Fechar menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__list">
+          <li><a class="mobile-drawer__link" href="../index.html"><span>Início</span></a></li>
+          <li><a class="mobile-drawer__link" href="../paginas/projetos/rock-sertao.html"><span>Rock Sertão</span></a></li>
+          <li><a class="mobile-drawer__link" href="../paginas/sobre.html"><span>Sobre</span></a></li>
+          <li><a class="mobile-drawer__link" href="../paginas/projetos.html" aria-current="page"><span>Projetos</span></a></li>
+          <li><a class="mobile-drawer__link" href="../paginas/transparencia.html"><span>Transparência</span></a></li>
+      </ul>
+      <a class="btn btn--primary" href="../index.html#contato">Entrar em contato</a>
+      <div class="mobile-drawer__secondary">
+        <a class="mobile-drawer__sublink" href="../paginas/atividades.html">Atividades Formativas</a>
+        <a class="mobile-drawer__sublink" href="../paginas/galeria.html">Galeria de Fotos</a>
+        <a class="mobile-drawer__sublink" href="../paginas/documentos.html">Documentos e Editais</a>
+        <a class="mobile-drawer__sublink" href="../paginas/parceria.html">Parcerias</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <nav class="breadcrumb-bar" aria-label="Navegação estrutural">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Início</a></li>
+          <li class="breadcrumb__item"><span class="breadcrumb__current" aria-current="page">Projetos</span></li>
+        </ol>
+      </div>
     </nav>
 
-    <!-- MENU MOBILE -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Eixos de Atuação</span>
+        <h1 class="page-hero__title">Nossos Projetos</h1>
+        <p class="page-hero__lead">Iniciativas que conectam música independente, audiovisual e capacitação cultural no interior de Sergipe.</p>
+      </div>
+    </section>
 
-    <div class="mobile-menu" id="mobile-menu"><button class="mobile-menu-close" id="close-menu-btn">
-            <svg fill="none" stroke="currentColor" viewbox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-        </button>
-        <a href="../index.html" class="mobile-nav-link">Início</a> <a href="../index.html#quem-somos"
-        class="mobile-nav-link">Quem Somos</a>
-        <a href="./documentos.html" class="mobile-nav-link">Documentos</a> <a
-        href="./projetos.html" class="mobile-nav-link">Projetos</a>
-        <a href="../index.html#atividades"
-        class="mobile-nav-link">Atividades</a>
-        <a href="../index.html#galeria"class="mobile-nav-link">Galeria</a> 
-        <a href="./parceria.html"class="mobile-nav-link">Parcerias</a>
-        </a> 
-        <a href="./transparencia.html"
-        class="mobile-nav-link">Transparência</a>
-        <a href="../index.html#contato"class="btn-contact">Contato</a>
+    <section class="section">
+      <div class="container stack-lg">
+        <article class="edition-spotlight">
+          <div class="stack-md">
+            <div>
+              <span class="eyebrow">Projeto Principal • Desde 2001</span>
+              <h2 class="section-title">Festival <span class="accent">Rock Sertão</span></h2>
+            </div>
+            <p class="text-secondary">Realizado desde 2001, é um dos maiores encontros de música independente do Nordeste, reunindo palco, formação, atitude e memória coletiva de forma gratuita em Nossa Senhora da Glória/SE.</p>
+            <ul class="tag-list">
+              <li class="tag-pill">Música Independente</li>
+              <li class="tag-pill">Oficinas</li>
+              <li class="tag-pill">Gratuito</li>
+              <li class="tag-pill">25 Anos em 2026</li>
+            </ul>
+            <div>
+              <a class="btn btn--primary" href="projetos/rock-sertao.html">Ver página do Rock Sertão <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </div>
+          <div class="edition-spotlight__media">
+            <img src="../assets/img/rock-sertao-2025/palco-veio-banda.webp" alt="Palco iluminado do Festival Rock Sertão" width="1280" height="853" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <div class="grid grid--3">
+          <article class="media-card">
+            <div class="media-card__thumb">
+              <img src="../assets/img/projetos/cine-sertao-tela.webp" alt="Tela de projeção do Cine Sertão na Arte" width="1024" height="680" loading="lazy" decoding="async">
+              <span class="media-card__tag">Audiovisual</span>
+            </div>
+            <div class="media-card__body">
+              <h2 class="media-card__title">Cine Sertão na Arte</h2>
+              <p class="media-card__desc">Difusão de audiovisual com sessões abertas, debates, mediação cultural e oficinas que aproximam público, território e criação.</p>
+              <div class="media-card__footer">
+                <a class="btn btn--ghost btn--sm" href="projetos/cine-sertao-na-arte.html">Explorar projeto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card__thumb">
+              <img src="../assets/img/projetos/circuito-formativo-atividade.webp" alt="Atividade do Circuito Formativo" width="1200" height="674" loading="lazy" decoding="async">
+              <span class="media-card__tag">Formação</span>
+            </div>
+            <div class="media-card__body">
+              <h2 class="media-card__title">Circuito Formativo</h2>
+              <p class="media-card__desc">Capacitação em música, audiovisual e gestão cultural com foco em desenvolvimento de artistas, coletivos e agentes culturais.</p>
+              <div class="media-card__footer">
+                <a class="btn btn--ghost btn--sm" href="projetos/circuito-formativo.html">Conhecer processo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card__thumb">
+              <img src="../assets/img/atividades/palestra-vozes-negras-capa.webp" alt="Atividades Formativas Etapa II Rock Sertão 25 Anos" width="1200" height="800" loading="lazy" decoding="async">
+              <span class="media-card__tag">Etapa II • 2026</span>
+            </div>
+            <div class="media-card__body">
+              <h2 class="media-card__title">Atividades Formativas</h2>
+              <p class="media-card__desc">Grade de 8 palestras, workshops e oficinas gratuitas ligadas à edição de 25 anos do Rock Sertão.</p>
+              <div class="media-card__footer">
+                <a class="btn btn--ghost btn--sm" href="atividades.html">Ver todas as 8 ações <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <div class="social-links">
+            <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a class="social-link" href="https://www.youtube.com/c/Sert%C3%A3onaArte" target="_blank" rel="noopener noreferrer" aria-label="Canal do YouTube Sertão na Arte">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/rocksertao" target="_blank" rel="noopener noreferrer" aria-label="Facebook do Rock Sertão">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Programação</h2>
+          <ul class="footer-links">
+            <li><a href="../paginas/projetos/rock-sertao.html">Festival Rock Sertão</a></li>
+            <li><a href="../paginas/atividades.html">Atividades Formativas</a></li>
+            <li><a href="../paginas/projetos.html">Todos os Projetos</a></li>
+            <li><a href="../paginas/galeria.html">Galeria de Fotos</a></li>
+            <li><a href="../paginas/quero-tocar.html">Arquivo Quero Tocar 2026</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Institucional</h2>
+          <ul class="footer-links">
+            <li><a href="../paginas/sobre.html">Sobre a Associação</a></li>
+            <li><a href="../paginas/transparencia.html">Transparência e Convênios</a></li>
+            <li><a href="../paginas/documentos.html">Documentos e Editais</a></li>
+            <li><a href="../paginas/parceria.html">Rede de Parcerias</a></li>
+            <li><a href="../index.html#contato">Fale Conosco</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Contato e Sede</h2>
+          <ul class="footer-contact-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>CNPJ: 13.304.024/0001-86</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Manoel Vieira de Souza, nº 561, Bairro Brasília — CEP 49.680-000, Nossa Senhora da Glória/SE</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:sertaonaarte@gmail.com">sertaonaarte@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Associação Cultural Sertão na Arte. Todos os direitos reservados.</p>
+        <p>Site desenvolvido por Júlio Monteiro</p>
+      </div>
     </div>
-    <br>
+  </footer>
 
-        <section id="projetos" class="secondary">
-
-        <div class="container">
-
-         <h2 class="section-title">NOSSOS <span class="text-gradient">PROJETOS</span>
-
-        </h2>
-
-        <p class="project-page-intro">Clique em cada projeto para abrir uma página própria com história, momentos marcantes, galeria de fotos, vídeos e a identidade visual de cada iniciativa.</p>
-
-         <a href="./projetos/rock-sertao.html" class="project-card-link card accent-gradient mb-16 project-card-link--featured">
-            <div class="project-card-link__media">
-                <img src="../rock sertão 2025/ROCK SERTÃO (37).jpg" alt="Palco do Festival Rock Sertão" class="img-rock-sertao-projeto">
-            </div>
-
-            <div class="project-card-link__content">
-                <span class="project-card-link__tag">Projeto Principal</span>
-                <h3>Festival Rock Sertão</h3>
-                <p class="text-gray-300 mb-24">Realizado desde 2001, é um dos maiores encontros de música independente do Nordeste, reunindo palco, formação, atitude e memória coletiva.</p>
-
-                <div class="project-card-link__pills">
-                    <span class="project-pill">Música</span>
-                    <span class="project-pill">Oficinas</span>
-                    <span class="project-pill">Gratuito</span>
-                </div>
-
-                <span class="project-card-link__cta">Ver história do projeto →</span>
-            </div>
-         </a>
-
-         <div class="grid-2">
-
-            <a href="./projetos/cine-sertao-na-arte.html" class="project-card-link card project-card-link--cine">
-             <div class="project-card-link__header">
-                <span class="project-card-link__tag">Audiovisual</span>
-             </div>
-
-             <h3>Cine Sertão na Arte</h3>
-
-             <p class="text-gray-400 text-sm">Difusão de audiovisual com sessões, debates, mediação cultural e oficinas que aproximam público, território e criação.</p>
-
-             <img src="../marcas/tela.jpg" alt="Tela de projeção do Cine Sertão na Arte" class="cine-sertao">
-
-             <span class="project-card-link__cta">Explorar narrativa audiovisual →</span>
-            </a>
-
-            <a href="./projetos/circuito-formativo.html" class="project-card-link card project-card-link--formacao">
-             <div class="project-card-link__header">
-                <span class="project-card-link__tag">Formação</span>
-             </div>
-
-             <h3>Circuito Formativo</h3>
-
-             <p class="text-gray-400 text-sm">Capacitação em música, audiovisual e gestão cultural com foco em desenvolvimento de artistas, coletivos e agentes culturais.</p>
-             <img src="../marcas/IMG_3105.JPG" alt="Atividade do Circuito Formativo" class="img-circuito-formativo">
-
-             <span class="project-card-link__cta">Conhecer processo e impacto →</span>
-            </a>
-
-         </div>
-
-        </div>
-    
-     </section>
-
-    <footer>
-
-        <div class="container">
-
-            <div class="footer-top">
-
-                <div class="footer-logo-section">
-
-                    <div class="logo-placeholder">
-
-                        
-                    </div>
-
-                    <div class="logo-text">
-
-                        <p>ROCK SERTÃO</p>
-
-                        <p>Associação Cultural Sertão na Arte</p>
-
-                    </div>
-
-                </div>
-
-                <div class="footer-info">
-                    <p>CNPJ: 13.304.024/0001-86</p>
-
-                    <p>Rua Manoel Vieira de Souza, nº 561 – Brasília</p>
-
-                    <p>CEP 49.680-000 – Nossa Senhora da Glória/SE</p>
-
-                    <p>E-mail: sertaonaarte@gmail.com</p>
-
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-
-                <p>© 2025 Associação Cultural Sertão na Arte. Todos os direitos reservados.</p>
-                <p style="font-size: 13px; color: #9ca3af; margin: 6px 0 0 0;">Site desenvolvido por Júlio Monteiro</p>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-<script src="../js/script.js?v=2" defer></script>
+  <!-- VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="../assets/js/accessibility.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

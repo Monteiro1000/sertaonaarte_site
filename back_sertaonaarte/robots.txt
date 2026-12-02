@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /codigo/
+Disallow: /paginas/admin-votacao.html
+
+Sitemap: https://sertaonaarte.com.br/sitemap.xml

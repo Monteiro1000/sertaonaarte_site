@@ -1,298 +1,341 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cine Sertão na Arte</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../css/style.css?v=9">
-    <link rel="icon" href="../../marcas/lOGO SERTAO NA ARTE PNG.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cine Sertão na Arte | Associação Cultural Sertão na Arte</title>
+  <meta name="description" content="Cine Sertão na Arte: sessões abertas, debates, mediação cultural e oficinas audiovisuais em Nossa Senhora da Glória/SE.">
+  <meta name="theme-color" content="#0f0d0b">
+  <link rel="canonical" href="https://sertaonaarte.com.br/paginas/projetos/cine-sertao-na-arte.html">
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Associação Cultural Sertão na Arte">
+  <meta property="og:title" content="Cine Sertão na Arte | Associação Cultural Sertão na Arte">
+  <meta property="og:description" content="Cine Sertão na Arte: sessões abertas, debates, mediação cultural e oficinas audiovisuais em Nossa Senhora da Glória/SE.">
+  <meta property="og:url" content="https://sertaonaarte.com.br/paginas/projetos/cine-sertao-na-arte.html">
+  <meta property="og:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cine Sertão na Arte | Associação Cultural Sertão na Arte">
+  <meta name="twitter:description" content="Cine Sertão na Arte: sessões abertas, debates, mediação cultural e oficinas audiovisuais em Nossa Senhora da Glória/SE.">
+  <meta name="twitter:image" content="https://sertaonaarte.com.br/assets/img/brand/og-sertao-na-arte.jpg">
+
+  <link rel="icon" type="image/png" href="../../assets/img/brand/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/img/brand/favicon.png">
+
+  <!-- Tipografia (font-display: swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Design System Modular -->
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/pages.css">
+
 </head>
-<body class="project-page theme-cine">
-    <nav>
-        <div class="nav-container">
-            <div class="logo-section">
-                <div class="logo-placeholder"></div>
-                <div class="nav-links">
-                    <a href="../../index.html" class="nav-link">Início</a>
-                    <a href="../../index.html#quem-somos" class="nav-link">Quem Somos</a>
-                    <a href="../documentos.html" class="nav-link">Documentos</a>
-                    <a href="../projetos.html" class="nav-link">Projetos</a>
-                    <a href="../../index.html#atividades" class="nav-link">Atividades</a>
-                    <a href="../../index.html#galeria" class="nav-link">Galeria</a>
-                    <a href="../parceria.html" class="nav-link">Parcerias</a>
-                    <a href="../transparencia.html" class="nav-link">Transparência</a>
-                    <a href="../../index.html#contato" class="btn-contact">Contato</a>
-                </div>
-            </div>
-            <button class="mobile-menu-btn" id="mobile-menu-btn">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                </svg>
-            </button>
-        </div>
+<body class="theme-cine">
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../../index.html" aria-label="Associação Cultural Sertão na Arte — Página inicial">
+        <img src="../../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="site-brand__logo" loading="eager" fetchpriority="high" decoding="async">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="../../index.html">Início</a></li>
+          <li><a class="site-nav__link" href="../../paginas/projetos/rock-sertao.html">Rock Sertão</a></li>
+          <li><a class="site-nav__link" href="../../paginas/sobre.html">Sobre</a></li>
+          <li><a class="site-nav__link" href="../../paginas/projetos.html" aria-current="page">Projetos</a></li>
+          <li><a class="site-nav__link" href="../../paginas/transparencia.html">Transparência</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="../../index.html#contato">Contato</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__panel" aria-label="Menu mobile">
+      <div class="mobile-drawer__header">
+        <span class="mobile-drawer__title">Navegação</span>
+        <button type="button" class="mobile-drawer__close" id="mobile-drawer-close" aria-label="Fechar menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__list">
+          <li><a class="mobile-drawer__link" href="../../index.html"><span>Início</span></a></li>
+          <li><a class="mobile-drawer__link" href="../../paginas/projetos/rock-sertao.html"><span>Rock Sertão</span></a></li>
+          <li><a class="mobile-drawer__link" href="../../paginas/sobre.html"><span>Sobre</span></a></li>
+          <li><a class="mobile-drawer__link" href="../../paginas/projetos.html" aria-current="page"><span>Projetos</span></a></li>
+          <li><a class="mobile-drawer__link" href="../../paginas/transparencia.html"><span>Transparência</span></a></li>
+      </ul>
+      <a class="btn btn--primary" href="../../index.html#contato">Entrar em contato</a>
+      <div class="mobile-drawer__secondary">
+        <a class="mobile-drawer__sublink" href="../../paginas/atividades.html">Atividades Formativas</a>
+        <a class="mobile-drawer__sublink" href="../../paginas/galeria.html">Galeria de Fotos</a>
+        <a class="mobile-drawer__sublink" href="../../paginas/documentos.html">Documentos e Editais</a>
+        <a class="mobile-drawer__sublink" href="../../paginas/parceria.html">Parcerias</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <nav class="breadcrumb-bar" aria-label="Navegação estrutural">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../../index.html">Início</a></li>
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="../projetos.html">Projetos</a></li>
+          <li class="breadcrumb__item"><span class="breadcrumb__current" aria-current="page">Cine Sertão na Arte</span></li>
+        </ol>
+      </div>
     </nav>
 
-    <div class="mobile-menu" id="mobile-menu">
-        <button class="mobile-menu-close" id="close-menu-btn">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-        </button>
-        <a href="../../index.html" class="mobile-nav-link">Início</a>
-        <a href="../../index.html#quem-somos" class="mobile-nav-link">Quem Somos</a>
-        <a href="../documentos.html" class="mobile-nav-link">Documentos</a>
-        <a href="../projetos.html" class="mobile-nav-link">Projetos</a>
-        <a href="../../index.html#atividades" class="mobile-nav-link">Atividades</a>
-        <a href="../../index.html#galeria" class="mobile-nav-link">Galeria</a>
-        <a href="../parceria.html" class="mobile-nav-link">Parcerias</a>
-        <a href="../transparencia.html" class="mobile-nav-link">Transparência</a>
-        <a href="../../index.html#contato" class="btn-contact">Contato</a>
-    </div>
-
-    <main>
-        <section class="project-hero">
-            <div class="container">
-                <a href="../projetos.html" class="project-back-link">← Voltar para projetos</a>
-
-                <div class="project-hero__grid">
-                    <div class="project-hero__content">
-                        <span class="project-kicker">Audiovisual • sessões • debates</span>
-                        <h1 class="project-title">Cine Sertão na Arte</h1>
-                        <p class="project-lead">O Cine Sertão na Arte transforma a experiência audiovisual em encontro: tela, conversa, mediação cultural e oficinas que aproximam o público de novas narrativas e do exercício criativo no sertão.</p>
-
-                        <div class="project-actions">
-                            <a href="#historia" class="btn-contact">Conhecer a proposta</a>
-                            <a href="#galeria" class="btn-contact">Ver ambiência</a>
-                            <a href="#conexoes" class="btn-contact">Acessar conexões</a>
-                        </div>
-                    </div>
-
-                    <div class="project-hero__visual">
-                        <img src="../../marcas/tela.jpg" alt="Tela de projeção do Cine Sertão na Arte">
-                        <div class="project-hero__overlay">
-                            <p>No Cine Sertão, a exibição é só o começo: cada sessão abre espaço para leitura crítica, partilha de repertórios e ativação de novas vozes.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-stat-grid">
-                    <div class="project-stat">
-                        <strong>Sessões abertas</strong>
-                        <span>para aproximar diferentes públicos do audiovisual e incentivar o acesso cultural.</span>
-                    </div>
-                    <div class="project-stat">
-                        <strong>Debates</strong>
-                        <span>que prolongam o filme em conversa, escuta e reflexão sobre território e linguagem.</span>
-                    </div>
-                    <div class="project-stat">
-                        <strong>Oficinas</strong>
-                        <span>voltadas à formação de novos olhares, novas práticas e novas narrativas.</span>
-                    </div>
-                </div>
+    <section class="page-hero">
+      <div class="container">
+        <div class="project-split">
+          <div class="stack-md">
+            <div>
+              <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg> Audiovisual • Sessões • Debates</span>
+              <h1 class="page-hero__title">Cine Sertão na Arte</h1>
             </div>
-        </section>
-
-        <section class="project-section" id="historia">
-            <div class="container">
-                <div class="project-subnav">
-                    <a href="#historia">História</a>
-                    <a href="#circuito">Como acontece</a>
-                    <a href="#galeria">Fotos</a>
-                    <a href="#videos">Vídeos</a>
-                    <a href="#conexoes">Conexões</a>
-                </div>
-
-                <p class="project-section__intro">A identidade visual desta página busca trazer o clima do audiovisual: luz azulada, atmosfera de sala escura e foco em imagem, escuta e presença.</p>
-
-                <div class="project-story-grid">
-                    <div class="project-story">
-                        <h3>Quando a tela vira ponto de encontro</h3>
-                        <p>O Cine Sertão na Arte nasce do entendimento de que o audiovisual é uma linguagem capaz de criar pontes entre repertórios, territórios e pessoas. O projeto organiza sessões, ativa debates e amplia o contato do público com obras, temas e perspectivas que nem sempre chegam aos circuitos tradicionais do interior.</p>
-                        <p>Mais do que exibir filmes, a proposta constrói contexto. Cada encontro favorece a mediação cultural, estimula a leitura crítica e convida o público a falar sobre imagem, som, memória, identidade e pertencimento.</p>
-                        <p>Ao incluir oficinas e processos formativos, o projeto também avança para além da recepção. Ele oferece caminhos para que novos realizadores, produtores e curiosos experimentem a criação audiovisual como ferramenta de expressão e transformação.</p>
-
-                        <div class="project-quote">
-                            <p>“No Cine Sertão, ver é apenas o primeiro gesto. O essencial acontece quando o filme continua na conversa, no olhar crítico e no desejo de criar.”</p>
-                        </div>
-                    </div>
-
-                    <aside class="project-highlight-box">
-                        <h3>Essência do projeto</h3>
-                        <ul>
-                            <li>Sessões comentadas com mediação cultural e abertura para diálogo com o público.</li>
-                            <li>Debates que ampliam a experiência para temas sociais, estéticos e territoriais.</li>
-                            <li>Oficinas e formações para estimular novos criadores e fortalecer repertórios.</li>
-                            <li>Construção de um ambiente acessível, acolhedor e sensível para o audiovisual.</li>
-                        </ul>
-                    </aside>
-                </div>
+            <p class="text-secondary">O Cine Sertão na Arte transforma a experiência audiovisual em encontro: tela, conversa, mediação cultural e oficinas que aproximam o público de novas narrativas e do exercício criativo no sertão.</p>
+            <div class="page-hero__actions">
+              <a class="btn btn--primary" href="#historia">Conhecer a proposta</a>
+              <a class="btn btn--secondary" href="#fotos">Ver registros</a>
             </div>
-        </section>
-
-        <section class="project-section secondary" id="circuito">
-            <div class="container">
-                <h2 class="section-title">COMO A <span class="text-gradient">EXPERIÊNCIA</span> ACONTECE</h2>
-                <div class="project-timeline">
-                    <div class="timeline-item">
-                        <span class="timeline-year">Curadoria</span>
-                        <div class="timeline-content">
-                            <h4>Escolha de obras e temas</h4>
-                            <p>A programação considera potência estética, diálogo com o território e capacidade de provocar conversa e reflexão.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-year">Sessão</span>
-                        <div class="timeline-content">
-                            <h4>Exibição e fruição coletiva</h4>
-                            <p>A sala se torna espaço de encontro, atenção compartilhada e formação de repertório audiovisual.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-year">Debate</span>
-                        <div class="timeline-content">
-                            <h4>Troca de leituras e escuta</h4>
-                            <p>Após a exibição, o projeto estimula conversas que aprofundam temas, estéticas e relações com a realidade local.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-year">Oficina</span>
-                        <div class="timeline-content">
-                            <h4>Da recepção à criação</h4>
-                            <p>Os processos formativos ajudam a transformar interesse em prática, aproximando o público da produção audiovisual.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-impact-grid" style="margin-top: 24px;">
-                    <div class="project-impact-card">
-                        <h3>Olhar crítico</h3>
-                        <p>O público amplia seu repertório e exercita leituras mais sensíveis e complexas sobre imagem e narrativa.</p>
-                    </div>
-                    <div class="project-impact-card">
-                        <h3>Território em foco</h3>
-                        <p>As conversas aproximam o audiovisual das questões locais, valorizando experiências e memórias do sertão.</p>
-                    </div>
-                    <div class="project-impact-card">
-                        <h3>Novas vozes</h3>
-                        <p>O projeto estimula que mais pessoas experimentem criar, registrar e contar histórias próprias.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="project-section" id="galeria">
-            <div class="container">
-                <h2 class="section-title">CENAS E <span class="text-gradient">ATMOSFERAS</span></h2>
-                <div class="project-gallery-grid">
-                    <figure>
-                        <img src="../../marcas/tela.jpg" alt="Tela montada para projeção audiovisual">
-                        <figcaption>A montagem da sessão cria o ambiente de escuta e concentração que define a experiência do Cine Sertão.</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../../marcas/IMG_3138.JPG" alt="Registro de atividade cultural da associação">
-                        <figcaption>O projeto se integra a outras ações da associação, ampliando circulação e encontro de públicos.</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../../marcas/sharedimage-1.webp" alt="Peça visual ligada às ações da associação">
-                        <figcaption>Imagem, comunicação e atmosfera visual ajudam a preparar o público para cada sessão e debate.</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../../marcas/design_sertao_na_arte.png" alt="Arte gráfica do Sertão na Arte">
-                        <figcaption>A identidade gráfica reforça o cuidado curatorial e a construção de uma experiência sensível.</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../../marcas/ajustada.png" alt="Imagem institucional da associação">
-                        <figcaption>O audiovisual também é ferramenta de mobilização, memória e presença cultural no território.</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../../marcas/whatsapp-image-2022-12-24-at-12.10.03.webp" alt="Registro de ação cultural da associação">
-                        <figcaption>Cada encontro ajuda a formar públicos mais atentos e dispostos a dialogar com diferentes narrativas.</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <section class="project-section secondary" id="videos">
-            <div class="container">
-                <h2 class="section-title">IMAGEM, SOM E <span class="text-gradient">NARRATIVA</span></h2>
-                <div class="project-video-grid">
-                    <div class="video-item">
-                        <iframe src="https://www.youtube.com/embed/dy_fm6LoYHo?si=utiz-4GPUhl8TScd" title="Registro audiovisual da Associação Cultural Sertão na Arte" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                    <div class="video-item">
-                        <iframe src="https://www.youtube.com/embed/_jYNiMKQN_0?si=-nELzw34TtjQtL7F" title="Vídeo da Associação Cultural Sertão na Arte" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </div>
-                <p class="project-video-note">Os registros audiovisuais ajudam a estender o projeto para além da sessão presencial, mantendo a circulação das narrativas.</p>
-            </div>
-        </section>
-
-        <section class="project-section" id="conexoes">
-            <div class="container">
-                <h2 class="section-title">CONEXÕES <span class="text-gradient">ESSENCIAIS</span></h2>
-                <div class="project-resource-list">
-                    <article class="project-resource-item">
-                        <h3>Canal da associação</h3>
-                        <p>Assista a registros e acompanhe materiais audiovisuais que ajudam a contextualizar a ação cultural.</p>
-                        <a href="https://www.youtube.com/c/SertãonaArte" target="_blank" rel="noreferrer" class="btn-contact">Abrir canal</a>
-                    </article>
-                    <article class="project-resource-item">
-                        <h3>Rede de parcerias</h3>
-                        <p>Veja como o trabalho em rede fortalece a circulação das ações e amplia o alcance do projeto.</p>
-                        <a href="../parceria.html" class="btn-contact">Ver parcerias</a>
-                    </article>
-                    <article class="project-resource-item">
-                        <h3>Outros projetos</h3>
-                        <p>Navegue por iniciativas ligadas à música, à formação e a outros eixos de atuação da associação.</p>
-                        <a href="../projetos.html" class="btn-contact">Explorar projetos</a>
-                    </article>
-                </div>
-
-                <div class="project-cta-grid" style="margin-top: 24px;">
-                    <div class="project-cta-panel">
-                        <h3>Quer levar essa experiência adiante?</h3>
-                        <p>O Cine Sertão se fortalece quando público, parceiros e agentes culturais se conectam para ampliar acesso e repertório.</p>
-                        <a href="../../index.html#contato" class="project-back-link">Falar com a associação →</a>
-                    </div>
-                    <div class="project-cta-panel">
-                        <h3>Memória em construção</h3>
-                        <p>Essa página pode crescer com novas fotos, mostras, sinopses e registros de oficinas conforme o acervo do projeto for ampliado.</p>
-                        <a href="../transparencia.html" class="project-back-link">Acompanhar a instituição →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-top">
-                <div class="footer-logo-section">
-                    <div class="logo-placeholder"></div>
-                    <div class="logo-text">
-                        <p>ROCK SERTÃO</p>
-                        <p>Associação Cultural Sertão na Arte</p>
-                    </div>
-                </div>
-
-                <div class="footer-info">
-                    <p>CNPJ: 13.304.024/0001-86</p>
-                    <p>Rua Manoel Vieira de Souza, nº 561 – Brasília</p>
-                    <p>CEP 49.680-000 – Nossa Senhora da Glória/SE</p>
-                    <p>E-mail: sertaonaarte@gmail.com</p>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2025 Associação Cultural Sertão na Arte. Todos os direitos reservados.</p>
-                <p style="font-size: 13px; color: #9ca3af; margin: 6px 0 0 0;">Site desenvolvido por Júlio Monteiro</p>
-            </div>
+          </div>
+          <div class="project-visual">
+            <img src="../../assets/img/projetos/cine-sertao-tela.webp" alt="Tela de projeção montada para o Cine Sertão na Arte" width="1024" height="680" loading="eager" fetchpriority="high" decoding="async">
+          </div>
         </div>
-    </footer>
 
-    <script src="../../js/script.js?v=2" defer></script>
+        <div class="stats-strip stats-strip--3 mt-8">
+          <div class="stat-item">
+            <strong class="stat-item__value">Sessões Abertas</strong>
+            <span class="stat-item__label">para aproximar diferentes públicos do audiovisual e incentivar o acesso cultural.</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-item__value">Debates</strong>
+            <span class="stat-item__label">que prolongam o filme em conversa, escuta e reflexão sobre território e linguagem.</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-item__value">Oficinas</strong>
+            <span class="stat-item__label">voltadas à formação de novos olhares, novas práticas e novas narrativas.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="historia">
+      <div class="container">
+        <div class="project-split">
+          <div class="stack-md">
+            <h2 class="section-title">Quando a tela vira <span class="accent">ponto de encontro</span></h2>
+            <p class="text-secondary">O Cine Sertão na Arte nasce do entendimento de que o audiovisual é uma linguagem capaz de criar pontes entre repertórios, territórios e pessoas. O projeto organiza sessões, ativa debates e amplia o contato do público com obras, temas e perspectivas que nem sempre chegam aos circuitos tradicionais do interior.</p>
+            <p class="text-secondary">Mais do que exibir filmes, a proposta constrói contexto. Cada encontro favorece a mediação cultural, estimula a leitura crítica e convida o público a falar sobre imagem, som, memória, identidade e pertencimento.</p>
+            <p class="text-secondary">Ao incluir oficinas e processos formativos, o projeto também avança para além da recepção. Ele oferece caminhos para que novos realizadores, produtores e curiosos experimentem a criação audiovisual como ferramenta de expressão e transformação.</p>
+            <blockquote class="editorial-quote">“No Cine Sertão, ver é apenas o primeiro gesto. O essencial acontece quando o filme continua na conversa, no olhar crítico e no desejo de criar.”</blockquote>
+          </div>
+          <aside class="card card--accent stack-md">
+            <h3>Essência do projeto</h3>
+            <ul class="bullet-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Sessões comentadas com mediação cultural e abertura para diálogo com o público.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Debates que ampliam a experiência para temas sociais, estéticos e territoriais.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Oficinas e formações para estimular novos criadores e fortalecer repertórios.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Construção de um ambiente acessível, acolhedor e sensível para o audiovisual.</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Metodologia</span>
+          <h2 class="section-title">Como a experiência <span class="accent">acontece</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline__item">
+            <span class="timeline__year">01 • Curadoria</span>
+            <h3 class="timeline__title">Escolha de obras e temas</h3>
+            <p class="timeline__text">A programação considera potência estética, diálogo com o território e capacidade de provocar conversa e reflexão.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__year">02 • Sessão</span>
+            <h3 class="timeline__title">Exibição e fruição coletiva</h3>
+            <p class="timeline__text">A sala se torna espaço de encontro, atenção compartilhada e formação de repertório audiovisual.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__year">03 • Debate</span>
+            <h3 class="timeline__title">Troca de leituras e escuta</h3>
+            <p class="timeline__text">Após a exibição, o projeto estimula conversas que aprofundam temas, estéticas e relações com a realidade local.</p>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__year">04 • Oficina</span>
+            <h3 class="timeline__title">Da recepção à criação</h3>
+            <p class="timeline__text">Os processos formativos ajudam a transformar interesse em prática, aproximando o público da produção audiovisual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fotos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> Registros</span>
+          <h2 class="section-title">Cenas e <span class="accent">Atmosferas</span></h2>
+        </div>
+        <div class="gallery-grid">
+          
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/cine-sertao-tela.webp" data-lightbox-alt="Tela montada para projeção audiovisual do Cine Sertão" data-lightbox-caption="Montagem da sessão que cria o ambiente de escuta e concentração." aria-label="Ampliar: Tela montada para projeção audiovisual do Cine Sertão">
+              <img src="../../assets/img/projetos/cine-sertao-tela.webp" alt="Tela montada para projeção audiovisual do Cine Sertão" width="1024" height="680" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Montagem da sessão que cria o ambiente de escuta e concentração.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/acao-cultural-associacao.webp" data-lightbox-alt="Registro de atividade cultural da associação" data-lightbox-caption="Integração do audiovisual com outras ações da associação." aria-label="Ampliar: Registro de atividade cultural da associação">
+              <img src="../../assets/img/projetos/acao-cultural-associacao.webp" alt="Registro de atividade cultural da associação" width="1200" height="674" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Integração do audiovisual com outras ações da associação.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/peca-visual-associacao.webp" data-lightbox-alt="Peça visual ligada às ações da associação" data-lightbox-caption="Comunicação e atmosfera visual preparando o público para cada sessão." aria-label="Ampliar: Peça visual ligada às ações da associação">
+              <img src="../../assets/img/projetos/peca-visual-associacao.webp" alt="Peça visual ligada às ações da associação" width="1200" height="1200" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Comunicação e atmosfera visual preparando o público para cada sessão.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/identidade-sertao-na-arte.webp" data-lightbox-alt="Arte gráfica do Sertão na Arte" data-lightbox-caption="Identidade gráfica reforçando o cuidado curatorial." aria-label="Ampliar: Arte gráfica do Sertão na Arte">
+              <img src="../../assets/img/projetos/identidade-sertao-na-arte.webp" alt="Arte gráfica do Sertão na Arte" width="1200" height="800" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Identidade gráfica reforçando o cuidado curatorial.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/imagem-institucional.webp" data-lightbox-alt="Imagem institucional da associação" data-lightbox-caption="Audiovisual como ferramenta de mobilização e presença cultural." aria-label="Ampliar: Imagem institucional da associação">
+              <img src="../../assets/img/projetos/imagem-institucional.webp" alt="Imagem institucional da associação" width="1200" height="1545" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Audiovisual como ferramenta de mobilização e presença cultural.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button type="button" class="gallery-item__btn" data-lightbox-group="cine" data-lightbox-src="../../assets/img/projetos/encontro-publico-2022.webp" data-lightbox-alt="Registro de encontro cultural com público" data-lightbox-caption="Encontros que formam públicos atentos a diferentes narrativas." aria-label="Ampliar: Registro de encontro cultural com público">
+              <img src="../../assets/img/projetos/encontro-publico-2022.webp" alt="Registro de encontro cultural com público" width="1024" height="784" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="gallery-item__caption">Encontros que formam públicos atentos a diferentes narrativas.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg> Audiovisual</span>
+          <h2 class="section-title">Imagem, Som e <span class="accent">Narrativa</span></h2>
+        </div>
+        <div class="video-grid video-grid--2">
+          
+          <div class="yt-facade" data-video-id="dy_fm6LoYHo" data-video-title="Registro audiovisual da Associação Cultural Sertão na Arte">
+            <button type="button" class="yt-facade__trigger" aria-label="Reproduzir vídeo: Registro audiovisual da Associação Cultural Sertão na Arte">
+              <img class="yt-facade__poster" src="https://i.ytimg.com/vi/dy_fm6LoYHo/hqdefault.jpg" alt="Registro audiovisual da Associação Cultural Sertão na Arte" width="480" height="360" loading="lazy" decoding="async">
+              <span class="yt-facade__scrim" aria-hidden="true"></span>
+              <span class="yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+              <span class="yt-facade__label">Audiovisual Sertão na Arte</span>
+            </button>
+          </div>
+          
+          <div class="yt-facade" data-video-id="_jYNiMKQN_0" data-video-title="Vídeo da Associação Cultural Sertão na Arte">
+            <button type="button" class="yt-facade__trigger" aria-label="Reproduzir vídeo: Vídeo da Associação Cultural Sertão na Arte">
+              <img class="yt-facade__poster" src="https://i.ytimg.com/vi/_jYNiMKQN_0/hqdefault.jpg" alt="Vídeo da Associação Cultural Sertão na Arte" width="480" height="360" loading="lazy" decoding="async">
+              <span class="yt-facade__scrim" aria-hidden="true"></span>
+              <span class="yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+              <span class="yt-facade__label">Memória Cultural em Vídeo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="../../assets/img/brand/logo-sertao-na-arte.webp" alt="Associação Cultural Sertão na Arte" width="520" height="247" class="footer-brand__logo" loading="lazy" decoding="async">
+          <p class="footer-brand__desc">Organização cultural atuante desde 2010 em Nossa Senhora da Glória/SE, realizadora do Festival Rock Sertão e de ações permanentes de formação e difusão artística.</p>
+          <div class="social-links">
+            <a class="social-link" href="https://www.instagram.com/rocksertao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Rock Sertão">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a class="social-link" href="https://www.youtube.com/c/Sert%C3%A3onaArte" target="_blank" rel="noopener noreferrer" aria-label="Canal do YouTube Sertão na Arte">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/rocksertao" target="_blank" rel="noopener noreferrer" aria-label="Facebook do Rock Sertão">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Programação</h2>
+          <ul class="footer-links">
+            <li><a href="../../paginas/projetos/rock-sertao.html">Festival Rock Sertão</a></li>
+            <li><a href="../../paginas/atividades.html">Atividades Formativas</a></li>
+            <li><a href="../../paginas/projetos.html">Todos os Projetos</a></li>
+            <li><a href="../../paginas/galeria.html">Galeria de Fotos</a></li>
+            <li><a href="../../paginas/quero-tocar.html">Arquivo Quero Tocar 2026</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Institucional</h2>
+          <ul class="footer-links">
+            <li><a href="../../paginas/sobre.html">Sobre a Associação</a></li>
+            <li><a href="../../paginas/transparencia.html">Transparência e Convênios</a></li>
+            <li><a href="../../paginas/documentos.html">Documentos e Editais</a></li>
+            <li><a href="../../paginas/parceria.html">Rede de Parcerias</a></li>
+            <li><a href="../../index.html#contato">Fale Conosco</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__title">Contato e Sede</h2>
+          <ul class="footer-contact-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>CNPJ: 13.304.024/0001-86</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua Manoel Vieira de Souza, nº 561, Bairro Brasília — CEP 49.680-000, Nossa Senhora da Glória/SE</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:sertaonaarte@gmail.com">sertaonaarte@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Associação Cultural Sertão na Arte. Todos os direitos reservados.</p>
+        <p>Site desenvolvido por Júlio Monteiro</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+  <script src="../../assets/js/accessibility.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/gallery.js" defer></script>
+  <script src="../../assets/js/youtube-facade.js" defer></script>
 </body>
 </html>
