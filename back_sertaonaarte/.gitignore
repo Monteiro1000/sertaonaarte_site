@@ -33,3 +33,7 @@ ips_bloqueados.json
 *.bak
 *.backup
 *~
+
+# Materiais brutos de design (157 MB) — não subir para produção
+DESIGNER EM PRODUÇÃO/
+
