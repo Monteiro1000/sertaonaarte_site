@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "sync:aovivo": "uv run --with pillow python scripts/sync-ao-vivo.py"
+  },
   "dependencies": {
     "frame": "^1.0.0-alpha.2"
   }

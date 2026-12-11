@@ -42,6 +42,7 @@
   <link rel="stylesheet" href="assets/css/layout.css">
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/ao-vivo.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -126,6 +127,7 @@
         <ul class="site-nav__list">
           <li><a class="site-nav__link" href="index.html" aria-current="page">Início</a></li>
           <li><a class="site-nav__link" href="paginas/projetos/rock-sertao.html">Rock Sertão</a></li>
+          <li><a class="site-nav__link site-nav__link--live" href="#ao-vivo"><span class="live-badge__dot" aria-hidden="true"></span>Ao Vivo</a></li>
           <li><a class="site-nav__link" href="paginas/sobre.html">Sobre</a></li>
           <li><a class="site-nav__link" href="paginas/projetos.html">Projetos</a></li>
           <li><a class="site-nav__link" href="paginas/transparencia.html">Transparência</a></li>
@@ -158,6 +160,7 @@
       <ul class="mobile-drawer__list">
           <li><a class="mobile-drawer__link" href="index.html" aria-current="page"><span>Início</span></a></li>
           <li><a class="mobile-drawer__link" href="paginas/projetos/rock-sertao.html"><span>Rock Sertão</span></a></li>
+          <li><a class="mobile-drawer__link" href="#ao-vivo"><span>● Ao Vivo Agora</span></a></li>
           <li><a class="mobile-drawer__link" href="paginas/sobre.html"><span>Sobre</span></a></li>
           <li><a class="mobile-drawer__link" href="paginas/projetos.html"><span>Projetos</span></a></li>
           <li><a class="mobile-drawer__link" href="paginas/transparencia.html"><span>Transparência</span></a></li>
@@ -196,6 +199,33 @@
         <div class="collage-hero__visual">
           <img src="assets/img/textures/pincelada-mostarda.webp" alt="" width="875" height="230" aria-hidden="true" class="brush-accent collage-hero__stroke" loading="eager" fetchpriority="high" decoding="async">
           <img src="assets/img/brand/logo-rock-sertao-25-anos.webp" alt="Logo oficial Rock Sertão 25 Anos" width="900" height="564" class="collage-hero__logo" loading="eager" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- COBERTURA EM TEMPO REAL (ACONTECENDO AGORA) -->
+    <section class="section section--alt" id="ao-vivo" aria-labelledby="home-ao-vivo-titulo">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <p class="eyebrow"><span class="live-badge"><span class="live-badge__dot" aria-hidden="true"></span> Rolando Agora • Ao Vivo</span></p>
+            <h2 class="section-title" id="home-ao-vivo-titulo">Rock Sertão <span class="title-mark">Ao Vivo</span></h2>
+            <p class="section-subtitle">Acompanhe os registros mais recentes direto da Praça de Eventos e do Pavilhão Criativo Maria Barreto.</p>
+          </div>
+          <a class="btn btn--secondary" href="paginas/projetos/rock-sertao.html#galeria-ao-vivo">Hub Completo Ao Vivo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+
+        <div data-live-hub data-mode="preview" data-limit="6" data-base-path="" data-full-url="paginas/projetos/rock-sertao.html#galeria-ao-vivo">
+          <div class="live-toolbar">
+            <div class="live-filters" role="group" aria-label="Filtrar cobertura ao vivo por categoria" data-live-filters></div>
+            <div class="live-meta-bar">
+              <span data-live-status aria-live="polite">Carregando cobertura ao vivo...</span>
+              <button type="button" class="live-refresh-btn" data-live-refresh aria-label="Atualizar registros ao vivo"></button>
+            </div>
+          </div>
+
+          <div class="live-grid live-grid--preview" data-live-grid aria-live="polite"></div>
+          <div class="live-more-wrap" data-live-more></div>
         </div>
       </div>
     </section>
@@ -582,6 +612,8 @@
   <script src="assets/js/theme.js" defer></script>
   <script src="assets/js/accessibility.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/ao-vivo/manifest.js" defer></script>
+  <script src="assets/js/ao-vivo.js" defer></script>
   <script src="assets/js/youtube-facade.js" defer></script>
   <script src="assets/js/contact.js" defer></script>
 </body>

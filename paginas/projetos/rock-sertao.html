@@ -42,6 +42,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/pages.css">
+  <link rel="stylesheet" href="../../assets/css/ao-vivo.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -103,6 +104,7 @@
         <ul class="site-nav__list">
           <li><a class="site-nav__link" href="../../index.html">Início</a></li>
           <li><a class="site-nav__link" href="../../paginas/projetos/rock-sertao.html" aria-current="page">Rock Sertão</a></li>
+          <li><a class="site-nav__link site-nav__link--live" href="#galeria-ao-vivo"><span class="live-badge__dot" aria-hidden="true"></span>Ao Vivo</a></li>
           <li><a class="site-nav__link" href="../../paginas/sobre.html">Sobre</a></li>
           <li><a class="site-nav__link" href="../../paginas/projetos.html">Projetos</a></li>
           <li><a class="site-nav__link" href="../../paginas/transparencia.html">Transparência</a></li>
@@ -135,6 +137,7 @@
       <ul class="mobile-drawer__list">
           <li><a class="mobile-drawer__link" href="../../index.html"><span>Início</span></a></li>
           <li><a class="mobile-drawer__link" href="../../paginas/projetos/rock-sertao.html" aria-current="page"><span>Rock Sertão</span></a></li>
+          <li><a class="mobile-drawer__link" href="#galeria-ao-vivo"><span>● Ao Vivo Agora</span></a></li>
           <li><a class="mobile-drawer__link" href="../../paginas/sobre.html"><span>Sobre</span></a></li>
           <li><a class="mobile-drawer__link" href="../../paginas/projetos.html"><span>Projetos</span></a></li>
           <li><a class="mobile-drawer__link" href="../../paginas/transparencia.html"><span>Transparência</span></a></li>
@@ -185,6 +188,7 @@
         </div>
 
         <nav class="subnav mt-8" aria-label="Atalhos da página Festival Rock Sertão">
+          <a href="#galeria-ao-vivo">● Ao Vivo Agora</a>
           <a href="#programacao">Programação por Dia</a>
           <a href="#atracoes">Atrações</a>
           <a href="#acessibilidade">Guia de Acessibilidade</a>
@@ -507,19 +511,29 @@
     </section>
 
     <!-- ======================================================================
-         5. SEÇÃO #galeria-ao-vivo — PREPARAÇÃO PARA COBERTURA EM TEMPO REAL
-         Será ativada durante o evento (removendo o atributo `hidden`) para
-         receber o feed de fotos ao vivo diretamente da Praça de Eventos.
+         5. SEÇÃO #galeria-ao-vivo — COBERTURA EM TEMPO REAL (ATIVA)
+         Lê automaticamente `codigo/ao-vivo-api.php` (ou fallback `manifest.js`).
+         Novas fotos/vídeos e novas subpastas aparecem sem editar código.
          ====================================================================== -->
-    <section class="section section--alt" id="galeria-ao-vivo" aria-labelledby="galeria-ao-vivo-titulo" hidden>
+    <section class="section section--alt" id="galeria-ao-vivo" aria-labelledby="galeria-ao-vivo-titulo">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow eyebrow--rust">Cobertura em Tempo Real • 11 e 12/12</p>
-          <h2 class="section-title" id="galeria-ao-vivo-titulo">Rock Sertão <span class="title-mark">Ao Vivo</span></h2>
-          <p class="section-subtitle">Registros atualizados em tempo real dos palcos, do público e do Pavilhão Criativo durante o festival.</p>
+          <p class="eyebrow"><span class="live-badge"><span class="live-badge__dot" aria-hidden="true"></span> Ao Vivo • Rolando Agora</span></p>
+          <h2 class="section-title" id="galeria-ao-vivo-titulo">Cobertura em <span class="title-mark">Tempo Real</span></h2>
+          <p class="section-subtitle">Registros atualizados direto da Praça de Eventos e do Pavilhão Criativo. Filtre por categoria ou toque em qualquer foto/vídeo para abrir em tela cheia.</p>
         </div>
-        <div class="gallery-grid" id="galeria-ao-vivo-feed" aria-live="polite">
-          <!-- Itens do feed ao vivo serão inseridos aqui durante o evento -->
+
+        <div data-live-hub data-mode="full" data-base-path="../../">
+          <div class="live-toolbar">
+            <div class="live-filters" role="group" aria-label="Filtrar cobertura ao vivo por categoria" data-live-filters></div>
+            <div class="live-meta-bar">
+              <span data-live-status aria-live="polite">Carregando cobertura ao vivo...</span>
+              <button type="button" class="live-refresh-btn" data-live-refresh aria-label="Atualizar registros ao vivo"></button>
+            </div>
+          </div>
+
+          <div class="live-grid" id="galeria-ao-vivo-feed" data-live-grid aria-live="polite"></div>
+          <div class="live-more-wrap" data-live-more></div>
         </div>
       </div>
     </section>
@@ -1091,6 +1105,8 @@
   <script src="../../assets/js/accessibility.js" defer></script>
   <script src="../../assets/js/main.js" defer></script>
   <script src="../../assets/js/rock-sertao-programacao.js" defer></script>
+  <script src="../../assets/ao-vivo/manifest.js" defer></script>
+  <script src="../../assets/js/ao-vivo.js" defer></script>
   <script src="../../assets/js/gallery.js" defer></script>
   <script src="../../assets/js/youtube-facade.js" defer></script>
 </body>
