@@ -1,5 +1,7 @@
 {
   "scripts": {
+    "sync:galeria": "node scripts/sync-galeria.mjs",
+    "marca:publico": "node scripts/aplicar-marca-dagua.mjs",
     "sync:aovivo": "uv run --with pillow python scripts/sync-ao-vivo.py"
   },
   "dependencies": {
