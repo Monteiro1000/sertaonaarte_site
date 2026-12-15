@@ -62,22 +62,22 @@ window.DRIVE_GALLERY_URL = DRIVE_GALLERY_URL;
     var eyebrow = document.createElement('p');
     eyebrow.className = 'drive-cta__eyebrow';
     eyebrow.textContent = isBottom
-      ? 'Google Drive • Fotos em Alta Resolução e Vídeos'
-      : 'Acervo Completo • 2 Dias de Festival';
+      ? 'Google Drive • Fotos dos Shows, do Público e Vídeos'
+      : 'Acervo Completo • Fotos dos Shows e do Público';
     textWrap.appendChild(eyebrow);
 
     var title = document.createElement('h3');
     title.className = 'drive-cta__title';
     title.textContent = isBottom
-      ? 'Quer ver todas as fotos e vídeos dos dois dias?'
+      ? 'Quer ver todas as fotos dos shows e do público?'
       : 'Acervo Completo no Google Drive';
     textWrap.appendChild(title);
 
     var desc = document.createElement('p');
     desc.className = 'drive-cta__desc';
     desc.textContent = isBottom
-      ? 'Acesse a pasta oficial no Google Drive para baixar registros em alta resolução de todos os shows, bastidores, Pavilhão Criativo e público.'
-      : 'Aqui você confere os destaques de cada banda. Para baixar todas as fotos e vídeos originais dos dois dias, acesse a pasta oficial no Google Drive.';
+      ? 'Acesse a pasta oficial no Google Drive para baixar em alta resolução todas as fotos das bandas, do público (sexta e sábado), bastidores e vídeos dos dois dias de festival.'
+      : 'Aqui você confere os destaques de cada banda. Para baixar todas as fotos dos shows, do público (sexta e sábado) e vídeos originais, acesse a pasta oficial no Google Drive.';
     textWrap.appendChild(desc);
 
     content.appendChild(textWrap);

@@ -37,7 +37,10 @@ ips_bloqueados.json
 # Materiais brutos de design (157 MB) — não subir para produção
 DESIGNER EM PRODUÇÃO/
 
-# Fotos do público com marca d'água (geradas para upload no Google Drive)
+# Pastas locais pesadas de fotos brutas / marca d'água (não subir no Git / deploy)
+fotos_publico/
 fotos_publico_com_marca/
+marcadagua/
+rocksertao_edicaohistorica_2026/
 .tmp_watermark_sample/
 
