@@ -1,6 +1,6 @@
 /* ==========================================================================
-   ROCK-SERTAO-PROGRAMACAO.JS — Abas Acessíveis por Dia (11/12 e 12/12/2026)
-   Detecta automaticamente a data do dispositivo: abre Sábado em 12/12/2026
+   ROCK-SERTAO-PROGRAMACAO.JS — Abas Acessíveis da Programação Histórica (11/12 e 12/12/2026)
+   Registro histórico dos dois dias da Edição Comemorativa de 25 Anos
    ========================================================================== */
 (function () {
   'use strict';
@@ -53,20 +53,8 @@
       });
     });
 
-    // Abre automaticamente na aba de Sábado (12/12) se a data do dispositivo for 12/12/2026
-    var now = new Date();
-    var isSaturdayEventDay =
-      now.getFullYear() === 2026 &&
-      now.getMonth() === 11 &&
-      now.getDate() === 12;
-
-    var initialDay = isSaturdayEventDay ? 'sabado' : 'sexta';
-    var initialTab = tabs.find(function (t) {
-      return t.getAttribute('data-day') === initialDay;
-    }) || tabs[0];
-
-    if (initialTab) {
-      activateTab(initialTab, false);
+    if (tabs[0]) {
+      activateTab(tabs[0], false);
     }
   });
 })();
