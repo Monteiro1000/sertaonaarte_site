@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
-  <link rel="stylesheet" href="../assets/css/galeria-shows.css?v=20261215">
+  <link rel="stylesheet" href="../assets/css/galeria-publico.css?v=20261215b">
 
 </head>
 <body>
@@ -123,34 +123,27 @@
       <div class="container">
         <p class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> Acervo Fotográfico Oficial</p>
         <h1 class="page-hero__title">Galeria de <span class="title-mark">Fotos</span></h1>
-        <p class="page-hero__lead">Reviva os shows da edição histórica de 25 anos do Festival Rock Sertão (11 e 12/12/2026) e explore o arquivo fotográfico de edições anteriores e ações formativas.</p>
+        <p class="page-hero__lead">Encontre e baixe sua foto na Galeria Oficial do Público do Rock Sertão 25 Anos (11 e 12/12/2026) e explore o arquivo fotográfico de edições anteriores e ações formativas.</p>
       </div>
     </section>
 
-    <!-- GALERIA OFICIAL DOS SHOWS 2026 (DINÂMICA + DRIVE CTA) -->
-    <section class="section section--alt" id="galeria-shows-2026" aria-labelledby="galeria-2026-titulo">
+    <!-- GALERIA OFICIAL DO PÚBLICO 2026 (DINÂMICA + DOWNLOAD DIRETO) -->
+    <section class="section section--alt" id="galeria-publico" aria-labelledby="galeria-2026-titulo">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow"><span class="memory-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg> Rock Sertão 25 Anos • 11 e 12/12/2026</span></p>
-          <h2 class="section-title" id="galeria-2026-titulo">Galeria Oficial <span class="title-mark">dos Shows</span></h2>
-          <p class="section-subtitle">Filtre por dia ou banda para reviver cada apresentação em tela cheia, baixar ou compartilhar sua foto favorita.</p>
+          <h2 class="section-title" id="galeria-2026-titulo">Galeria Oficial <span class="title-mark">do Público</span></h2>
+          <p class="section-subtitle">Filtre por dia, amplie qualquer foto em tela cheia ou clique diretamente em <strong>Baixar foto</strong> para salvar com a moldura oficial.</p>
         </div>
 
-        <div data-shows-gallery data-mode="full" data-base-path="../">
-          <div data-drive-banner="top"></div>
-
-          <div class="shows-controls">
-            <div class="shows-days-row">
-              <div class="shows-days" role="group" aria-label="Filtrar galeria por dia do festival" data-shows-days></div>
-              <span class="shows-status" data-shows-status aria-live="polite">Carregando galeria oficial...</span>
-            </div>
-            <div class="shows-filters" role="group" aria-label="Filtrar galeria por banda ou atração" data-shows-filters></div>
+        <div data-public-gallery data-page-size="24" data-base-path="../">
+          <div class="pub-toolbar">
+            <div class="pub-filters" role="group" aria-label="Filtrar fotos do público por dia" data-pub-filters></div>
+            <span class="pub-status" data-pub-status aria-live="polite">Carregando fotos do público...</span>
           </div>
 
-          <div class="shows-masonry" data-shows-grid aria-live="polite"></div>
-          <div class="shows-more-wrap" data-shows-more></div>
-
-          <div data-drive-banner="bottom"></div>
+          <div class="pub-grid" data-pub-grid aria-live="polite"></div>
+          <div class="pub-more-wrap" data-pub-more></div>
         </div>
       </div>
     </section>
@@ -356,8 +349,8 @@
   <script src="../assets/js/theme.js" defer></script>
   <script src="../assets/js/accessibility.js" defer></script>
   <script src="../assets/js/main.js" defer></script>
-  <script src="../assets/galeria-2026/manifest.js?v=20261215" defer></script>
-  <script src="../assets/js/galeria-shows.js?v=20261215" defer></script>
+  <script src="../assets/galeria-publico/manifest.js?v=20261215b" defer></script>
+  <script src="../assets/js/galeria-publico.js?v=20261215b" defer></script>
   <script src="../assets/js/gallery.js" defer></script>
 </body>
 </html>

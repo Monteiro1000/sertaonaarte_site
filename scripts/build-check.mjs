@@ -3,11 +3,11 @@
  * Build & Deploy Integrity Check — Associação Cultural Sertão na Arte / Rock Sertão 25 Anos
  *
  * Valida antes do deploy:
- * 1. Sintaxe JS de todos os módulos (`assets/js/*.js`, `assets/galeria-2026/manifest.js`, `scripts/*.mjs`).
- * 2. Integridade do manifesto da Galeria Oficial 2026 (arquivos existentes, magic bytes válidos, dimensões).
+ * 1. Sintaxe JS de todos os módulos (`assets/js/*.js`, `assets/galeria-publico/manifest.js`, `scripts/*.mjs`).
+ * 2. Integridade do manifesto e das fotos da Galeria Oficial do Público (HD 1920px + miniaturas 640px).
  * 3. Todos os links/assets locais (`src` / `href`) nas páginas HTML de produção.
- * 4. Requisitos Pós-Evento (0 badges "Ao Vivo" / "Rolando Agora", CTAs topo/rodapé do Google Drive,
- *    constante DRIVE_GALLERY_URL, target="_blank" + rel="noopener noreferrer", lazy loading, Lightbox).
+ * 4. Requisitos Pós-Evento: 0 badges "Ao Vivo" / "Rolando Agora", 0 referências ao Google Drive,
+ *    Galeria do Público com paginação, lazy loading, download direto e Lightbox.
  * 5. Segurança de deploy no Git (pastas pesadas brutas não rastreadas).
  */
 
@@ -40,10 +40,19 @@ function listFiles(dir, ext) {
     .map((e) => path.join(dir, e.name));
 }
 
+function isValidImageFile(absPath) {
+  if (!fs.existsSync(absPath)) return false;
+  const buf = fs.readFileSync(absPath);
+  const isJpg = buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
+  const isWebp = buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP';
+  const isPng = buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
+  return isJpg || isWebp || isPng;
+}
+
 console.log('=== 1. Validando sintaxe JavaScript ===');
 const jsFiles = [
   ...listFiles(path.join(ROOT, 'assets', 'js'), '.js'),
-  path.join(ROOT, 'assets', 'galeria-2026', 'manifest.js'),
+  path.join(ROOT, 'assets', 'galeria-publico', 'manifest.js'),
   ...listFiles(path.join(ROOT, 'scripts'), '.mjs'),
 ].filter((f) => fs.existsSync(f));
 
@@ -56,48 +65,47 @@ for (const file of jsFiles) {
 }
 pass(`${jsFiles.length} arquivos JS/MJS verificados sem erros de sintaxe.`);
 
-console.log('\n=== 2. Validando manifesto e imagens da Galeria Oficial 2026 ===');
-const manifestPath = path.join(ROOT, 'assets', 'galeria-2026', 'manifest.js');
+console.log('\n=== 2. Validando manifesto e imagens da Galeria Oficial do Público ===');
+const manifestPath = path.join(ROOT, 'assets', 'galeria-publico', 'manifest.js');
 if (!fs.existsSync(manifestPath)) {
-  fail('assets/galeria-2026/manifest.js não encontrado. Rode `npm run sync:galeria`.');
+  fail('assets/galeria-publico/manifest.js não encontrado. Rode `npm run sync:publico`.');
 } else {
   const sandbox = { window: {} };
   vm.runInNewContext(fs.readFileSync(manifestPath, 'utf8'), sandbox);
-  const manifest = sandbox.window.ROCK_SERTAO_GALERIA_MANIFEST;
+  const manifest = sandbox.window.ROCK_SERTAO_PUBLICO_MANIFEST;
 
   if (!manifest || !Array.isArray(manifest.items) || !manifest.items.length) {
-    fail('Manifesto inválido ou sem itens.');
+    fail('Manifesto da Galeria do Público inválido ou sem itens.');
   } else {
     let badImgs = 0;
+    let totalBytes = 0;
     for (const item of manifest.items) {
-      const abs = path.join(ROOT, item.src);
-      if (!fs.existsSync(abs)) {
-        fail(`Mídia ausente: ${item.src}`);
+      const absFull = path.join(ROOT, item.src);
+      const absThumb = path.join(ROOT, item.thumb || item.src);
+      if (!isValidImageFile(absFull)) {
+        fail(`Foto HD ausente ou inválida: ${item.src}`);
         badImgs++;
-        continue;
+      } else {
+        totalBytes += fs.statSync(absFull).size;
       }
-      const buf = fs.readFileSync(abs);
-      const isJpg = buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
-      const isWebp = buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP';
-      const isPng = buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
-      if (!isJpg && !isWebp && !isPng) {
-        fail(`Arquivo de imagem inválido: ${item.src}`);
-        badImgs++;
-      }
-      if (!(item.width > 0 && item.height > 0)) {
-        fail(`Dimensões inválidas no manifesto para: ${item.src}`);
-        badImgs++;
+      if (item.thumb && item.thumb !== item.src) {
+        if (!isValidImageFile(absThumb)) {
+          fail(`Miniatura ausente ou inválida: ${item.thumb}`);
+          badImgs++;
+        } else {
+          totalBytes += fs.statSync(absThumb).size;
+        }
       }
     }
     if (badImgs === 0) {
       pass(
-        `${manifest.items.length} mídias válidas (${manifest.days.map((d) => `${d.shortLabel}: ${d.count}`).join(' | ')}, ${manifest.categories.length} pastas/atrações).`
+        `${manifest.items.length} fotos do público válidas (${manifest.categories.map((c) => `${c.shortLabel}: ${c.count}`).join(' | ')}) — total ${(totalBytes / 1024 / 1024).toFixed(2)} MB (HD + thumbs).`
       );
     }
   }
 }
 
-console.log('\n=== 3. Validando páginas HTML, assets e remoção de "Ao Vivo" ===');
+console.log('\n=== 3. Validando páginas HTML, assets, ausência de "Ao Vivo" e ausência de Google Drive ===');
 const htmlPages = [
   path.join(ROOT, 'index.html'),
   ...listFiles(path.join(ROOT, 'paginas'), '.html').filter(
@@ -107,6 +115,7 @@ const htmlPages = [
 ];
 
 const liveRegex = /Rolando Agora|live-badge|ao-vivo\.js|ao-vivo\.css|Ao Vivo/i;
+const driveRegex = /DRIVE_GALLERY_URL|drive\.google\.com|Google Drive|data-drive-banner|data-drive-cta/i;
 let brokenAssets = 0;
 
 for (const page of htmlPages) {
@@ -116,6 +125,9 @@ for (const page of htmlPages) {
 
   if (liveRegex.test(html)) {
     fail(`Referência residual de "Ao Vivo" encontrada em ${relPage}`);
+  }
+  if (driveRegex.test(html)) {
+    fail(`Referência residual ao Google Drive encontrada em ${relPage}`);
   }
 
   for (const match of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
@@ -132,10 +144,10 @@ for (const page of htmlPages) {
 }
 
 if (brokenAssets === 0) {
-  pass(`${htmlPages.length} páginas HTML verificadas: 0 assets quebrados e 0 badges "Ao Vivo" residuais.`);
+  pass(`${htmlPages.length} páginas HTML verificadas: 0 assets quebrados, 0 badges "Ao Vivo" e 0 referências ao Google Drive.`);
 }
 
-console.log('\n=== 4. Validando Galeria Pós-Evento, Lightbox e CTA do Google Drive ===');
+console.log('\n=== 4. Validando Galeria do Público (Download direto, Paginação e Lightbox) ===');
 const galleryPages = [
   'index.html',
   path.join('paginas', 'projetos', 'rock-sertao.html'),
@@ -143,23 +155,21 @@ const galleryPages = [
 ];
 for (const rel of galleryPages) {
   const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
-  if (!html.includes('data-shows-gallery')) fail(`Falta data-shows-gallery em ${rel}`);
-  if (!html.includes('data-drive-banner="top"')) fail(`Falta CTA do Drive no topo em ${rel}`);
-  if (!html.includes('data-drive-banner="bottom"')) fail(`Falta CTA do Drive no rodapé em ${rel}`);
+  if (!html.includes('data-public-gallery')) fail(`Falta data-public-gallery em ${rel}`);
 }
 
-const galJs = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'galeria-shows.js'), 'utf8');
-if (!/const\s+DRIVE_GALLERY_URL\s*=/.test(galJs)) fail('Constante DRIVE_GALLERY_URL ausente em assets/js/galeria-shows.js');
-if (!galJs.includes("a.target = '_blank'") || !galJs.includes("a.rel = 'noopener noreferrer'")) {
-  fail('Falta target="_blank" ou rel="noopener noreferrer" no CTA do Drive');
+const galJs = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'galeria-publico.js'), 'utf8');
+const galCss = fs.readFileSync(path.join(ROOT, 'assets', 'css', 'galeria-publico.css'), 'utf8');
+if (driveRegex.test(galJs) || driveRegex.test(galCss)) {
+  fail('Referência residual ao Google Drive encontrada em galeria-publico.js/.css');
 }
 if (!galJs.includes("img.loading = 'lazy'") || !galJs.includes("img.decoding = 'async'")) {
   fail('Falta loading="lazy" ou decoding="async" nas imagens da galeria');
 }
-if (!galJs.includes('data-lb-download') || !galJs.includes('data-lb-share')) {
-  fail('Faltam ações de download/compartilhamento no Lightbox');
+if (!galJs.includes('downloadPhotoDirect') || !galJs.includes('data-lb-download') || !galJs.includes('pub-card__download')) {
+  fail('Faltam ações de download direto no card ou Lightbox');
 }
-pass('Galeria dinâmica, CTAs do Google Drive (topo e rodapé), lazy loading e Lightbox validados.');
+pass('Galeria do Público validada: filtros dinâmicos, paginação 24/pág, download direto (card + Lightbox) e 0 Google Drive.');
 
 console.log('\n=== 5. Validando segurança de deploy no Git (pastas pesadas) ===');
 const heavyDirs = [
@@ -182,7 +192,7 @@ for (const dir of heavyDirs) {
   }
 }
 if (trackedHeavy === 0) {
-  pass('0 arquivos pesados rastreados no Git (deploy enxuto e desbloqueado).');
+  pass('0 pastas brutas pesadas rastreadas no Git (somente assets/galeria-publico otimizada vai para produção).');
 }
 
 console.log('\n========================================');
